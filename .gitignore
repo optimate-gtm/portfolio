@@ -1,0 +1,15 @@
+# secrets and local state
+.env
+backups/
+out/
+
+# python and tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# OS and editors
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,42 @@
+{
+  "_note": "Case 03 / n8n lead routing. Contact properties for the routing demo. Created in the Pellandry demo portal on 2026-11-24 (approved, portal verified first). The HubSpot connector placed them in group custom_information.",
+  "objectType": "contacts",
+  "groupName": "custom_information",
+  "properties": [
+    {
+      "name": "pdy_test_batch",
+      "label": "PDY test batch",
+      "type": "string",
+      "fieldType": "text",
+      "description": "Batch tag on every routing-demo record so the audit baseline can exclude or archive them."
+    },
+    {
+      "name": "routing_score",
+      "label": "Routing score",
+      "type": "number",
+      "fieldType": "number",
+      "description": "Rule-based lead score, 0-100 (rules v1)."
+    },
+    {
+      "name": "routing_tier",
+      "label": "Routing tier",
+      "type": "string",
+      "fieldType": "text",
+      "description": "hot (70+), warm (40-69) or cold (under 40)."
+    },
+    {
+      "name": "routing_assigned_rep",
+      "label": "Routing assigned rep",
+      "type": "string",
+      "fieldType": "text",
+      "description": "Fictional rep from round-robin, or Fallback."
+    },
+    {
+      "name": "routing_reason",
+      "label": "Routing reason",
+      "type": "string",
+      "fieldType": "text",
+      "description": "round_robin, duplicate_keeps_original_rep, or the Fallback cause."
+    }
+  ]
+}

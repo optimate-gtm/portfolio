@@ -1,0 +1,33 @@
+row,apollo_status,waterfall_match,provider,validation,vs_apollo
+1,verified,found,Findymail,valid,same as Apollo
+2,verified,found,Findymail,valid,differs from Apollo
+3,verified,found,Findymail,valid,same as Apollo
+4,verified,found,Findymail,valid,same as Apollo
+5,verified,found,Findymail,valid,same as Apollo
+6,verified,found,Findymail,valid,same as Apollo
+7,verified,found,Findymail,valid,differs from Apollo
+8,verified,found,Findymail,valid,same as Apollo
+9,unavailable,found,Findymail,valid,fills Apollo gap
+10,verified,found,Findymail,valid,differs from Apollo
+11,verified,found,Findymail,valid,same as Apollo
+12,verified,found,Findymail,valid,same as Apollo
+13,verified,found,Findymail,valid,same as Apollo
+14,verified,found,Findymail,valid,same as Apollo
+15,verified,found,Findymail,valid,differs from Apollo
+16,verified,found,Findymail,valid,same as Apollo
+17,verified,found,Findymail,valid,same as Apollo
+18,verified,found,Findymail,valid,differs from Apollo
+19,verified,found,Findymail,valid,same as Apollo
+20,verified,found,Findymail,valid,same as Apollo
+21,verified,found,Findymail,valid,same as Apollo
+22,unavailable,not found,none,invalid (candidate rejected),no email either side
+23,verified,found,Findymail,valid,same as Apollo
+24,extrapolated,not found,none,n/a,Apollo only
+25,unavailable,found,Datagma,valid,fills Apollo gap
+26,verified,found,Findymail,valid,differs from Apollo
+27,verified,found,Findymail,valid,same as Apollo
+28,verified,found,Findymail,valid,same as Apollo
+29,verified,found,Findymail,valid,same as Apollo
+30,verified,found,Findymail,valid,same as Apollo
+31,verified,found,Findymail,valid,same as Apollo
+32,verified,found,Findymail,valid,same as Apollo

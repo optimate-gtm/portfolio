@@ -1,0 +1,28 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install test dependency
+        run: python -m pip install pytest
+      - name: Python tests (shared)
+        run: python -m pytest -q tests
+      - name: Python tests (case 02)
+        run: python -m pytest -q cases/02-enrichment-waterfall/tests
+      - name: Node tests (case 03)
+        run: node --test cases/03-n8n-routing/tests/routing.test.js cases/03-n8n-routing/tests/workflows.test.js
+      - name: Install pdftotext
+        run: sudo apt-get install -y poppler-utils
+      - name: Sanitize check
+        env:
+          SANITIZE_BLOCKLIST: ${{ secrets.SANITIZE_BLOCKLIST }}
+          SANITIZE_PATTERNS: ${{ secrets.SANITIZE_PATTERNS }}
+        run: python scripts/sanitize_check.py --require-blocklist --require-patterns

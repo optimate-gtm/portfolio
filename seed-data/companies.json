@@ -1,0 +1,662 @@
+[
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "thistledownsoftware.example.com",
+   "name": "Thistledown Software",
+   "numberofemployees": "120",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "GA"
+  },
+  "seed_id": "co-001"
+ },
+ {
+  "properties": {
+   "country": "United Kingdom",
+   "domain": "elmcrestsystems.example.com",
+   "name": "Elmcrest Systems",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-002"
+ },
+ {
+  "properties": {
+   "country": "",
+   "domain": "kestrelmoorlabs.example.com",
+   "name": "Kestrelmoor Labs",
+   "numberofemployees": "600",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "NY"
+  },
+  "seed_id": "co-003"
+ },
+ {
+  "properties": {
+   "country": "UK",
+   "domain": "oakenshawsystems.example.com",
+   "name": "Oakenshaw Systems",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-004"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "saltmarshsoftware.example.com",
+   "name": "Saltmarsh Software",
+   "numberofemployees": "40",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "MA"
+  },
+  "seed_id": "co-005"
+ },
+ {
+  "properties": {
+   "country": "Canada",
+   "domain": "elmcrestanalytics.example.com",
+   "name": "Elmcrest Analytics",
+   "numberofemployees": "600",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-006"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "brindlewoodlabs.example.com",
+   "name": "Brindlewood Labs",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "IL"
+  },
+  "seed_id": "co-007"
+ },
+ {
+  "properties": {
+   "country": "",
+   "domain": "dunmooranalytics.example.com",
+   "name": "Dunmoor Analytics",
+   "numberofemployees": "120",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "MA"
+  },
+  "seed_id": "co-008"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "ivybornelabs.example.com",
+   "name": "Ivyborne Labs",
+   "numberofemployees": "600",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-009"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "umberfieldworks.example.com",
+   "name": "Umberfield Works",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "CO"
+  },
+  "seed_id": "co-010"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "larkspirecloud.example.com",
+   "name": "Larkspire Cloud",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "NY"
+  },
+  "seed_id": "co-011"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "harrowgateanalytics.example.com",
+   "name": "Harrowgate Analytics",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "IL"
+  },
+  "seed_id": "co-012"
+ },
+ {
+  "properties": {
+   "country": "United Kingdom",
+   "domain": "larkspiresystems.example.com",
+   "name": "Larkspire Systems",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-013"
+ },
+ {
+  "properties": {
+   "country": "United Kingdom",
+   "domain": "umberfieldlabs.example.com",
+   "name": "Umberfield Labs",
+   "numberofemployees": "40",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-014"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "ivyborneworks.example.com",
+   "name": "Ivyborne Works",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "IL"
+  },
+  "seed_id": "co-015"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "harrowgateworks.example.com",
+   "name": "Harrowgate Works",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "IL"
+  },
+  "seed_id": "co-016"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "glimmertonsystems.example.com",
+   "name": "Glimmerton Systems",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-017"
+ },
+ {
+  "properties": {
+   "country": "Canada",
+   "domain": "mossbridgecloud.example.com",
+   "name": "Mossbridge Cloud",
+   "numberofemployees": "120",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-018"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "thistledownanalytics.example.com",
+   "name": "Thistledown Analytics",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "MA"
+  },
+  "seed_id": "co-019"
+ },
+ {
+  "properties": {
+   "country": "Canada",
+   "domain": "harrowgatesystems.example.com",
+   "name": "Harrowgate Systems",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-020"
+ },
+ {
+  "properties": {
+   "country": "United States of America",
+   "domain": "oakenshawanalytics.example.com",
+   "name": "Oakenshaw Analytics",
+   "numberofemployees": "350",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "CA"
+  },
+  "seed_id": "co-021"
+ },
+ {
+  "properties": {
+   "country": "Canada",
+   "domain": "umberfieldsoftware.example.com",
+   "name": "Umberfield Software",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-022"
+ },
+ {
+  "properties": {
+   "country": "Canada",
+   "domain": "dunmoorcloud.example.com",
+   "name": "Dunmoor Cloud",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-023"
+ },
+ {
+  "properties": {
+   "country": "United Kingdom",
+   "domain": "glimmertoncloud.example.com",
+   "name": "Glimmerton Cloud",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-024"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "cobaltineworks.example.com",
+   "name": "Cobaltine Works",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-025"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "dunmoorworks.example.com",
+   "name": "Dunmoor Works",
+   "numberofemployees": "600",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-026"
+ },
+ {
+  "properties": {
+   "country": "us",
+   "domain": "juniperlysoftware.example.com",
+   "name": "Juniperly Software",
+   "numberofemployees": "350",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "GA"
+  },
+  "seed_id": "co-027"
+ },
+ {
+  "properties": {
+   "country": "United Kingdom",
+   "domain": "mossbridgesoftware.example.com",
+   "name": "Mossbridge Software",
+   "numberofemployees": "40",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-028"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "brindlewoodworks.example.com",
+   "name": "Brindlewood Works",
+   "numberofemployees": "40",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-029"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "umberfieldanalytics.example.com",
+   "name": "Umberfield Analytics",
+   "numberofemployees": "350",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "MA"
+  },
+  "seed_id": "co-030"
+ },
+ {
+  "properties": {
+   "country": "canada",
+   "domain": "fernhollowlabs.example.com",
+   "name": "Fernhollow Labs",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-031"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "elmcrestlabs.example.com",
+   "name": "Elmcrest Labs",
+   "numberofemployees": "600",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "MA"
+  },
+  "seed_id": "co-032"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "cobaltinelabs.example.com",
+   "name": "Cobaltine Labs",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "IL"
+  },
+  "seed_id": "co-033"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "harrowgatesoftware.example.com",
+   "name": "Harrowgate Software",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "TX"
+  },
+  "seed_id": "co-034"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "quillbrookanalytics.example.com",
+   "name": "Quillbrook Analytics",
+   "numberofemployees": "120",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-035"
+ },
+ {
+  "properties": {
+   "country": "Canada",
+   "domain": "juniperlylabs.example.com",
+   "name": "Juniperly Labs",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-036"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "cobaltineanalytics.example.com",
+   "name": "Cobaltine Analytics",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "TX"
+  },
+  "seed_id": "co-037"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "ravenmereanalytics.example.com",
+   "name": "Ravenmere Analytics",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "CO"
+  },
+  "seed_id": "co-038"
+ },
+ {
+  "properties": {
+   "country": "",
+   "domain": "oakenshawsoftware.example.com",
+   "name": "Oakenshaw Software",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-039"
+ },
+ {
+  "properties": {
+   "country": "",
+   "domain": "fernhollowsystems.example.com",
+   "name": "Fernhollow Systems",
+   "numberofemployees": "200",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-040"
+ },
+ {
+  "properties": {
+   "country": "United States of America",
+   "domain": "brindlewoodsystems.example.com",
+   "name": "Brindlewood Systems",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "TX"
+  },
+  "seed_id": "co-041"
+ },
+ {
+  "properties": {
+   "country": "United States of America",
+   "domain": "thistledownsystems.example.com",
+   "name": "Thistledown Systems",
+   "numberofemployees": "40",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "CA"
+  },
+  "seed_id": "co-042"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "pinecroftersoftware.example.com",
+   "name": "Pinecrofter Software",
+   "numberofemployees": "350",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-043"
+ },
+ {
+  "properties": {
+   "country": "U.S.",
+   "domain": "pinecroftercloud.example.com",
+   "name": "Pinecrofter Cloud",
+   "numberofemployees": "350",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-044"
+ },
+ {
+  "properties": {
+   "country": "United Kingdom",
+   "domain": "juniperlyanalytics.example.com",
+   "name": "Juniperly Analytics",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-045"
+ },
+ {
+  "properties": {
+   "country": "U.S.",
+   "domain": "larkspiresoftware.example.com",
+   "name": "Larkspire Software",
+   "numberofemployees": "200",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "NY"
+  },
+  "seed_id": "co-046"
+ },
+ {
+  "properties": {
+   "country": "",
+   "domain": "ravenmeresoftware.example.com",
+   "name": "Ravenmere Software",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-047"
+ },
+ {
+  "properties": {
+   "country": "Canada",
+   "domain": "mossbridgeworks.example.com",
+   "name": "Mossbridge Works",
+   "numberofemployees": "40",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-048"
+ },
+ {
+  "properties": {
+   "country": "CA",
+   "domain": "kestrelmoorsoftware.example.com",
+   "name": "Kestrelmoor Software",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-049"
+ },
+ {
+  "properties": {
+   "country": "UK",
+   "domain": "fernhollowcloud.example.com",
+   "name": "Fernhollow Cloud",
+   "numberofemployees": "120",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-050"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "elmcrestcloud.example.com",
+   "name": "Elmcrest Cloud",
+   "numberofemployees": "80",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "NY"
+  },
+  "seed_id": "co-051"
+ },
+ {
+  "properties": {
+   "country": "",
+   "domain": "saltmarshanalytics.example.com",
+   "name": "Saltmarsh Analytics",
+   "numberofemployees": "200",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "CO"
+  },
+  "seed_id": "co-052"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "kestrelmoorcloud.example.com",
+   "name": "Kestrelmoor Cloud",
+   "numberofemployees": "900",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "CA"
+  },
+  "seed_id": "co-053"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "brindlewoodsoftware.example.com",
+   "name": "Brindlewood Software",
+   "numberofemployees": "40",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-054"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "pinecrofterlabs.example.com",
+   "name": "Pinecrofter Labs",
+   "numberofemployees": "350",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "GA"
+  },
+  "seed_id": "co-055"
+ },
+ {
+  "properties": {
+   "country": "United Kingdom",
+   "domain": "dunmoorsystems.example.com",
+   "name": "Dunmoor Systems",
+   "numberofemployees": "200",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": ""
+  },
+  "seed_id": "co-056"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "saltmarshsystems.example.com",
+   "name": "Saltmarsh Systems",
+   "numberofemployees": "120",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "NY"
+  },
+  "seed_id": "co-057"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "nettlefoldworks.example.com",
+   "name": "Nettlefold Works",
+   "numberofemployees": "25",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "WA"
+  },
+  "seed_id": "co-058"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "ravenmereworks.example.com",
+   "name": "Ravenmere Works",
+   "numberofemployees": "",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "CA"
+  },
+  "seed_id": "co-059"
+ },
+ {
+  "properties": {
+   "country": "United States",
+   "domain": "cobaltinecloud.example.com",
+   "name": "Cobaltine Cloud",
+   "numberofemployees": "200",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "state": "IL"
+  },
+  "seed_id": "co-060"
+ }
+]

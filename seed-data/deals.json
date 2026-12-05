@@ -1,0 +1,277 @@
+[
+ {
+  "company_seed_id": "co-011",
+  "properties": {
+   "amount": "60000",
+   "closedate": "2027-03-15",
+   "dealname": "Larkspire Cloud - Platform subscription",
+   "dealstage": "decisionmakerboughtin",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-001"
+ },
+ {
+  "company_seed_id": "co-042",
+  "properties": {
+   "amount": "60000",
+   "closedate": "2027-05-15",
+   "dealname": "Thistledown Systems - Platform subscription",
+   "dealstage": "appointmentscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-002"
+ },
+ {
+  "company_seed_id": "co-008",
+  "properties": {
+   "amount": "24000",
+   "closedate": "2027-06-15",
+   "dealname": "Dunmoor Analytics - Platform subscription",
+   "dealstage": "decisionmakerboughtin",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-003"
+ },
+ {
+  "company_seed_id": "co-035",
+  "properties": {
+   "amount": "12000",
+   "closedate": "2027-03-15",
+   "dealname": "Quillbrook Analytics - Platform subscription",
+   "dealstage": "presentationscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-004"
+ },
+ {
+  "company_seed_id": "co-004",
+  "properties": {
+   "amount": "24000",
+   "closedate": "2027-01-15",
+   "dealname": "Oakenshaw Systems - Platform subscription",
+   "dealstage": "closedlost",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-005"
+ },
+ {
+  "company_seed_id": "co-017",
+  "properties": {
+   "amount": "24000",
+   "closedate": "2027-06-15",
+   "dealname": "Glimmerton Systems - Platform subscription",
+   "dealstage": "decisionmakerboughtin",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-006"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "amount": "12000",
+   "closedate": "2027-05-15",
+   "dealname": "Pinecrofter Labs - Platform subscription",
+   "dealstage": "appointmentscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-007"
+ },
+ {
+  "company_seed_id": "co-014",
+  "properties": {
+   "amount": "",
+   "closedate": "2027-06-15",
+   "dealname": "Umberfield Labs - Platform subscription",
+   "dealstage": "contractsent",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-008"
+ },
+ {
+  "company_seed_id": "co-053",
+  "properties": {
+   "amount": "150000",
+   "closedate": "2027-01-15",
+   "dealname": "Kestrelmoor Cloud - Platform subscription",
+   "dealstage": "qualifiedtobuy",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-009"
+ },
+ {
+  "company_seed_id": "co-054",
+  "properties": {
+   "amount": "90000",
+   "closedate": "2027-06-15",
+   "dealname": "Brindlewood Software - Platform subscription",
+   "dealstage": "contractsent",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-010"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "amount": "36000",
+   "closedate": "2027-01-15",
+   "dealname": "Harrowgate Software - Platform subscription",
+   "dealstage": "qualifiedtobuy",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-011"
+ },
+ {
+  "company_seed_id": "co-039",
+  "properties": {
+   "amount": "",
+   "closedate": "2027-04-15",
+   "dealname": "Oakenshaw Software - Platform subscription",
+   "dealstage": "appointmentscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-012"
+ },
+ {
+  "company_seed_id": "co-006",
+  "properties": {
+   "amount": "90000",
+   "closedate": "2027-04-15",
+   "dealname": "Elmcrest Analytics - Platform subscription",
+   "dealstage": "closedwon",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-013"
+ },
+ {
+  "company_seed_id": "co-005",
+  "properties": {
+   "amount": "90000",
+   "closedate": "2027-04-15",
+   "dealname": "Saltmarsh Software - Platform subscription",
+   "dealstage": "appointmentscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-014"
+ },
+ {
+  "company_seed_id": "co-051",
+  "properties": {
+   "amount": "150000",
+   "closedate": "2027-03-15",
+   "dealname": "Elmcrest Cloud - Platform subscription",
+   "dealstage": "closedwon",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-015"
+ },
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "amount": "150000",
+   "closedate": "2027-02-15",
+   "dealname": "Oakenshaw Analytics - Platform subscription",
+   "dealstage": "qualifiedtobuy",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-016"
+ },
+ {
+  "company_seed_id": "co-001",
+  "properties": {
+   "amount": "90000",
+   "closedate": "2027-06-15",
+   "dealname": "Thistledown Software - Platform subscription",
+   "dealstage": "presentationscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-017"
+ },
+ {
+  "company_seed_id": "co-015",
+  "properties": {
+   "amount": "",
+   "closedate": "2027-02-15",
+   "dealname": "Ivyborne Works - Platform subscription",
+   "dealstage": "closedlost",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-018"
+ },
+ {
+  "company_seed_id": "co-007",
+  "properties": {
+   "amount": "12000",
+   "closedate": "2027-01-15",
+   "dealname": "Brindlewood Labs - Platform subscription",
+   "dealstage": "presentationscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-019"
+ },
+ {
+  "company_seed_id": "co-026",
+  "properties": {
+   "amount": "24000",
+   "closedate": "2027-03-15",
+   "dealname": "Dunmoor Works - Platform subscription",
+   "dealstage": "decisionmakerboughtin",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-020"
+ },
+ {
+  "company_seed_id": "co-060",
+  "properties": {
+   "amount": "90000",
+   "closedate": "2027-02-15",
+   "dealname": "Cobaltine Cloud - Platform subscription",
+   "dealstage": "presentationscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-021"
+ },
+ {
+  "company_seed_id": "co-047",
+  "properties": {
+   "amount": "12000",
+   "closedate": "2027-03-15",
+   "dealname": "Ravenmere Software - Platform subscription",
+   "dealstage": "closedwon",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-022"
+ },
+ {
+  "company_seed_id": "co-019",
+  "properties": {
+   "amount": "90000",
+   "closedate": "2027-02-15",
+   "dealname": "Thistledown Analytics - Platform subscription",
+   "dealstage": "presentationscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-023"
+ },
+ {
+  "company_seed_id": "co-056",
+  "properties": {
+   "amount": "36000",
+   "closedate": "2027-04-15",
+   "dealname": "Dunmoor Systems - Platform subscription",
+   "dealstage": "contractsent",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-024"
+ },
+ {
+  "company_seed_id": "co-031",
+  "properties": {
+   "amount": "36000",
+   "closedate": "2027-05-15",
+   "dealname": "Fernhollow Labs - Platform subscription",
+   "dealstage": "appointmentscheduled",
+   "pipeline": "default"
+  },
+  "seed_id": "dl-025"
+ }
+]

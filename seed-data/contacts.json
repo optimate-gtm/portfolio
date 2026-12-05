@@ -1,0 +1,3002 @@
+[
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "country": "Canada",
+   "email": "samuel.fairbourne@oakenshawanalytics.example.com",
+   "firstname": "Samuel",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Fairbourne",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0190",
+   "state": ""
+  },
+  "seed_id": "ct-001"
+ },
+ {
+  "company_seed_id": "co-048",
+  "properties": {
+   "country": "United States",
+   "email": "omar.kingsley@mossbridgeworks.example.com",
+   "firstname": "Omar",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Kingsley",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0154",
+   "state": "MA"
+  },
+  "seed_id": "ct-002"
+ },
+ {
+  "company_seed_id": "co-006",
+  "properties": {
+   "country": "Canada",
+   "email": "daniel.dunleavy@elmcrestanalytics.example.com",
+   "firstname": "Daniel",
+   "jobtitle": "",
+   "lastname": "Dunleavy",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0146",
+   "state": ""
+  },
+  "seed_id": "ct-003"
+ },
+ {
+  "company_seed_id": "co-038",
+  "properties": {
+   "country": "United States",
+   "email": "callum.abara@ravenmereanalytics.example.com",
+   "firstname": "Callum",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Abara",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0136",
+   "state": "MA"
+  },
+  "seed_id": "ct-004"
+ },
+ {
+  "company_seed_id": "co-030",
+  "properties": {
+   "country": "United States",
+   "email": "sven.lockridge@umberfieldanalytics.example.com",
+   "firstname": "Sven",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Lockridge",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "206.555.0118",
+   "state": "Wash."
+  },
+  "seed_id": "ct-005"
+ },
+ {
+  "company_seed_id": "co-023",
+  "properties": {
+   "country": "U.S.",
+   "email": "tomas.janssen@dunmoorcloud.example.com",
+   "firstname": "Tomas",
+   "jobtitle": "Sales Ops Manager",
+   "lastname": "Janssen",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0118",
+   "state": "WA"
+  },
+  "seed_id": "ct-006"
+ },
+ {
+  "company_seed_id": "co-029",
+  "properties": {
+   "country": "United States of America",
+   "email": "zainab.delgado@brindlewoodworks.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Delgado",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0109",
+   "state": "IL"
+  },
+  "seed_id": "ct-007"
+ },
+ {
+  "company_seed_id": "co-020",
+  "properties": {
+   "country": "U.S.",
+   "email": "hana.delgado@harrowgatesystems.example.com",
+   "firstname": "Hana",
+   "jobtitle": "Vice President, Sales",
+   "lastname": "Delgado",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0196",
+   "state": "WA"
+  },
+  "seed_id": "ct-008"
+ },
+ {
+  "company_seed_id": "co-016",
+  "properties": {
+   "country": "United States",
+   "email": "samuel.penhallow@harrowgateworks.example.com",
+   "firstname": "Samuel",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Penhallow",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(303) 555-0107",
+   "state": "Colorado"
+  },
+  "seed_id": "ct-009"
+ },
+ {
+  "company_seed_id": "co-051",
+  "properties": {
+   "country": "",
+   "email": "marisol.okafor@elmcrestcloud.example.com",
+   "firstname": "Marisol",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Okafor",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0175",
+   "state": "CA"
+  },
+  "seed_id": "ct-010"
+ },
+ {
+  "company_seed_id": "co-019",
+  "properties": {
+   "country": "",
+   "email": "ravi.penhallow@thistledownanalytics.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "director marketing",
+   "lastname": "Penhallow",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0181",
+   "state": "CO"
+  },
+  "seed_id": "ct-011"
+ },
+ {
+  "company_seed_id": "co-058",
+  "properties": {
+   "country": "United States",
+   "email": "sven.nakamura@nettlefoldworks.example.com",
+   "firstname": "Sven",
+   "jobtitle": "VP of Sales",
+   "lastname": "Nakamura",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0137",
+   "state": "WA"
+  },
+  "seed_id": "ct-012"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "country": "United States of America",
+   "email": "sven.whitcombe@pinecrofterlabs.example.com",
+   "firstname": "Sven",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0194",
+   "state": "TX"
+  },
+  "seed_id": "ct-013"
+ },
+ {
+  "company_seed_id": "co-051",
+  "properties": {
+   "country": "United States",
+   "email": "tomas.eastwick@elmcrestcloud.example.com",
+   "firstname": "Tomas",
+   "jobtitle": "",
+   "lastname": "Eastwick",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0128",
+   "state": "MA"
+  },
+  "seed_id": "ct-014"
+ },
+ {
+  "company_seed_id": "co-012",
+  "properties": {
+   "country": "USA",
+   "email": "zainab.iyer@harrowgateanalytics.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Iyer",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512 555 0179",
+   "state": "TX"
+  },
+  "seed_id": "ct-015"
+ },
+ {
+  "company_seed_id": "co-027",
+  "properties": {
+   "country": "United States",
+   "email": "christopher.iyer@juniperlysoftware.example.com",
+   "firstname": "Christopher",
+   "jobtitle": "",
+   "lastname": "Iyer",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0158",
+   "state": "IL"
+  },
+  "seed_id": "ct-016"
+ },
+ {
+  "company_seed_id": "co-014",
+  "properties": {
+   "country": "Canada",
+   "email": "mei.penhallow@umberfieldlabs.example.com",
+   "firstname": "Mei",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Penhallow",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "647.555.0129",
+   "state": ""
+  },
+  "seed_id": "ct-017"
+ },
+ {
+  "company_seed_id": "co-037",
+  "properties": {
+   "country": "Canada",
+   "email": "omar.castellan@cobaltineanalytics.example.com",
+   "firstname": "Omar",
+   "jobtitle": "",
+   "lastname": "Castellan",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0197",
+   "state": ""
+  },
+  "seed_id": "ct-018"
+ },
+ {
+  "company_seed_id": "co-031",
+  "properties": {
+   "country": "UK",
+   "email": "leila.whitcombe@fernhollowlabs.example.com",
+   "firstname": "Leila",
+   "jobtitle": "Revenue Ops Head",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0149",
+   "state": ""
+  },
+  "seed_id": "ct-019"
+ },
+ {
+  "company_seed_id": "co-023",
+  "properties": {
+   "country": "Great Britain",
+   "email": "wei.gupta@dunmoorcloud.example.com",
+   "firstname": "Wei",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Gupta",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0114",
+   "state": ""
+  },
+  "seed_id": "ct-020"
+ },
+ {
+  "company_seed_id": "co-007",
+  "properties": {
+   "country": "Canada",
+   "email": "aisha.underhill@brindlewoodlabs.example.com",
+   "firstname": "Aisha",
+   "jobtitle": "",
+   "lastname": "Underhill",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0175",
+   "state": ""
+  },
+  "seed_id": "ct-021"
+ },
+ {
+  "company_seed_id": "co-022",
+  "properties": {
+   "country": "CA",
+   "email": "priya.whitcombe@umberfieldsoftware.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0144",
+   "state": ""
+  },
+  "seed_id": "ct-022"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "country": "us",
+   "email": "aisha.fairbourne@pinecrofterlabs.example.com",
+   "firstname": "Aisha",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Fairbourne",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0114",
+   "state": "TX"
+  },
+  "seed_id": "ct-023"
+ },
+ {
+  "company_seed_id": "co-048",
+  "properties": {
+   "country": "CA",
+   "email": "samuel.lockridge@mossbridgeworks.example.com",
+   "firstname": "Samuel",
+   "jobtitle": "VP Sales",
+   "lastname": "Lockridge",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0164",
+   "state": ""
+  },
+  "seed_id": "ct-024"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "",
+   "email": "priya.jessop@mailbox-demo.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Sales Ops Manager",
+   "lastname": "Jessop",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0112",
+   "state": "GA"
+  },
+  "seed_id": "ct-025"
+ },
+ {
+  "company_seed_id": "co-018",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "diego.yarrow@mossbridgecloud.example.com",
+   "firstname": "Diego",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Yarrow",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0196",
+   "state": ""
+  },
+  "seed_id": "ct-026"
+ },
+ {
+  "company_seed_id": "co-046",
+  "properties": {
+   "country": "United States",
+   "email": "yusuf.eze@larkspiresoftware.example.com",
+   "firstname": "Yusuf",
+   "jobtitle": "",
+   "lastname": "Eze",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0115",
+   "state": "MA"
+  },
+  "seed_id": "ct-027"
+ },
+ {
+  "company_seed_id": "co-054",
+  "properties": {
+   "country": "United States",
+   "email": "dmitri.fontaine@brindlewoodsoftware.example.com",
+   "firstname": "Dmitri",
+   "jobtitle": "",
+   "lastname": "Fontaine",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0129",
+   "state": "CO"
+  },
+  "seed_id": "ct-028"
+ },
+ {
+  "company_seed_id": "co-029",
+  "properties": {
+   "country": "us",
+   "email": "william.okafor@brindlewoodworks.example.com",
+   "firstname": "William",
+   "jobtitle": "Manager, Sales Operations",
+   "lastname": "Okafor",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0174",
+   "state": "WA"
+  },
+  "seed_id": "ct-029"
+ },
+ {
+  "company_seed_id": "co-053",
+  "properties": {
+   "country": "United States",
+   "email": "yusuf.nakamura@kestrelmoorcloud.example.com",
+   "firstname": "Yusuf",
+   "jobtitle": "demand gen mgr",
+   "lastname": "",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0152",
+   "state": "IL"
+  },
+  "seed_id": "ct-030"
+ },
+ {
+  "company_seed_id": "co-006",
+  "properties": {
+   "country": "United States",
+   "email": "amara.aldermere@elmcrestanalytics.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Aldermere",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0176",
+   "state": "TX"
+  },
+  "seed_id": "ct-031"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "country": "",
+   "email": "katherine.ingram@harrowgatesoftware.example.com",
+   "firstname": "Katherine",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Ingram",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0121",
+   "state": "NY"
+  },
+  "seed_id": "ct-032"
+ },
+ {
+  "company_seed_id": "co-027",
+  "properties": {
+   "country": "Canada",
+   "email": "zainab.iyer@juniperlysoftware.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Iyer",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647 555 0174",
+   "state": ""
+  },
+  "seed_id": "ct-033"
+ },
+ {
+  "company_seed_id": "co-046",
+  "properties": {
+   "country": "Canada ",
+   "email": "priya.kowalczyk@larkspiresoftware.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Kowalczyk",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0148",
+   "state": ""
+  },
+  "seed_id": "ct-034"
+ },
+ {
+  "company_seed_id": "co-051",
+  "properties": {
+   "country": "united kingdom",
+   "email": "farid.fairbourne@elmcrestcloud.example.com",
+   "firstname": "Farid",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Fairbourne",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0110",
+   "state": ""
+  },
+  "seed_id": "ct-035"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "CA",
+   "email": "ines.zeller@mailbox-demo.example.com",
+   "firstname": "Ines",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Zeller",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "6475550124",
+   "state": ""
+  },
+  "seed_id": "ct-036"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "United States",
+   "email": "dmitri.calloway@mailbox-demo.example.com",
+   "firstname": "Dmitri",
+   "jobtitle": "",
+   "lastname": "Calloway",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0156",
+   "state": "CO"
+  },
+  "seed_id": "ct-037"
+ },
+ {
+  "company_seed_id": "co-046",
+  "properties": {
+   "country": "United States",
+   "email": "nicholas.oakridge@larkspiresoftware.example.com",
+   "firstname": "Nicholas",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Oakridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0110",
+   "state": "NY"
+  },
+  "seed_id": "ct-038"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "United States",
+   "email": "diego.eze@mailbox-demo.example.com",
+   "firstname": "Diego",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Eze",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "512.555.0126",
+   "state": "Tex."
+  },
+  "seed_id": "ct-039"
+ },
+ {
+  "company_seed_id": "co-023",
+  "properties": {
+   "country": "United States of America",
+   "email": "ines.oakridge@dunmoorcloud.example.com",
+   "firstname": "Ines",
+   "jobtitle": "head of revops",
+   "lastname": "Oakridge",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0122",
+   "state": "CO"
+  },
+  "seed_id": "ct-040"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "Canada",
+   "email": "kwame.castellan@mailbox-demo.example.com",
+   "firstname": "Kwame",
+   "jobtitle": "",
+   "lastname": "Castellan",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0195",
+   "state": ""
+  },
+  "seed_id": "ct-041"
+ },
+ {
+  "company_seed_id": "co-058",
+  "properties": {
+   "country": "us",
+   "email": "leila.hartwell@nettlefoldworks.example.com",
+   "firstname": "Leila",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Hartwell",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "4045550103",
+   "state": "GA"
+  },
+  "seed_id": "ct-042"
+ },
+ {
+  "company_seed_id": "co-037",
+  "properties": {
+   "country": "United States of America",
+   "email": "hana.aldermere@cobaltineanalytics.example.com",
+   "firstname": "Hana",
+   "jobtitle": "head of revops",
+   "lastname": "Aldermere",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0102",
+   "state": "MA"
+  },
+  "seed_id": "ct-043"
+ },
+ {
+  "company_seed_id": "co-009",
+  "properties": {
+   "country": "United States of America",
+   "email": "rebecca.iyer@ivybornelabs.example.com",
+   "firstname": "Rebecca",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Iyer",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0190",
+   "state": "IL"
+  },
+  "seed_id": "ct-044"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "United States",
+   "email": "diego.fontaine@mailbox-demo.example.com",
+   "firstname": "Diego",
+   "jobtitle": "vp of sales",
+   "lastname": "",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0119",
+   "state": "WA"
+  },
+  "seed_id": "ct-045"
+ },
+ {
+  "company_seed_id": "co-040",
+  "properties": {
+   "country": "United States",
+   "email": "marisol.nakamura@fernhollowsystems.example.com",
+   "firstname": "Marisol",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Nakamura",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0180",
+   "state": "WA"
+  },
+  "seed_id": "ct-046"
+ },
+ {
+  "company_seed_id": "co-058",
+  "properties": {
+   "country": "us",
+   "email": "alexander.haddad@nettlefoldworks.example.com",
+   "firstname": "Alexander",
+   "jobtitle": "VP of Sales",
+   "lastname": "Haddad",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "303.555.0168",
+   "state": "CO"
+  },
+  "seed_id": "ct-047"
+ },
+ {
+  "company_seed_id": "co-060",
+  "properties": {
+   "country": "United States",
+   "email": "hana.iyer@cobaltinecloud.example.com",
+   "firstname": "Hana",
+   "jobtitle": "CRO",
+   "lastname": "",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0110",
+   "state": "TX"
+  },
+  "seed_id": "ct-048"
+ },
+ {
+  "company_seed_id": "co-006",
+  "properties": {
+   "country": "U.S.",
+   "email": "priya.oakridge@elmcrestanalytics.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Head of Revenue Operations",
+   "lastname": "Oakridge",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0110",
+   "state": "IL"
+  },
+  "seed_id": "ct-049"
+ },
+ {
+  "company_seed_id": "co-017",
+  "properties": {
+   "country": "Canada",
+   "email": "robert.lockridge@glimmertonsystems.example.com",
+   "firstname": "Robert",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Lockridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0192",
+   "state": ""
+  },
+  "seed_id": "ct-050"
+ },
+ {
+  "company_seed_id": "co-046",
+  "properties": {
+   "country": "UK",
+   "email": "michael.lindqvist@larkspiresoftware.example.com",
+   "firstname": "Michael",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Lindqvist",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "4155550180",
+   "state": ""
+  },
+  "seed_id": "ct-051"
+ },
+ {
+  "company_seed_id": "co-004",
+  "properties": {
+   "country": "USA",
+   "email": "wei.nakamura@oakenshawsystems.example.com",
+   "firstname": "Wei",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Nakamura",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0128",
+   "state": "CO"
+  },
+  "seed_id": "ct-052"
+ },
+ {
+  "company_seed_id": "co-049",
+  "properties": {
+   "country": "United States",
+   "email": "greta.rosethorn@kestrelmoorsoftware.example.com",
+   "firstname": "Greta",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Rosethorn",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0142",
+   "state": "CA"
+  },
+  "seed_id": "ct-053"
+ },
+ {
+  "company_seed_id": "co-003",
+  "properties": {
+   "country": "USA",
+   "email": "noor.kingsley@kestrelmoorlabs.example.com",
+   "firstname": "Noor",
+   "jobtitle": "Head of Revenue Operations",
+   "lastname": "Kingsley",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0166",
+   "state": "CA"
+  },
+  "seed_id": "ct-054"
+ },
+ {
+  "company_seed_id": "co-045",
+  "properties": {
+   "country": "Canada",
+   "email": "tomas.underhill@juniperlyanalytics.example.com",
+   "firstname": "Tomas",
+   "jobtitle": "VP of Sales",
+   "lastname": "Underhill",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647 555 0148",
+   "state": ""
+  },
+  "seed_id": "ct-055"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "Canada ",
+   "email": "ravi.underhill@mailbox-demo.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "director marketing",
+   "lastname": "Underhill",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0162",
+   "state": ""
+  },
+  "seed_id": "ct-056"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "USA",
+   "email": "elizabeth.underhill@mailbox-demo.example.com",
+   "firstname": "Elizabeth",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Underhill",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0146",
+   "state": "IL"
+  },
+  "seed_id": "ct-057"
+ },
+ {
+  "company_seed_id": "co-018",
+  "properties": {
+   "country": "USA",
+   "email": "noor.moreau@mossbridgecloud.example.com",
+   "firstname": "Noor",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Moreau",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404 555 0188",
+   "state": "GA"
+  },
+  "seed_id": "ct-058"
+ },
+ {
+  "company_seed_id": "co-031",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "ines.abara@fernhollowlabs.example.com",
+   "firstname": "Ines",
+   "jobtitle": "",
+   "lastname": "Abara",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0192",
+   "state": ""
+  },
+  "seed_id": "ct-059"
+ },
+ {
+  "company_seed_id": "co-029",
+  "properties": {
+   "country": "United States",
+   "email": "amara.rosethorn@brindlewoodworks.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Rosethorn",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512 555 0132",
+   "state": "Tex."
+  },
+  "seed_id": "ct-060"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "",
+   "email": "ravi.lindqvist@mailbox-demo.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Lindqvist",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0185",
+   "state": ""
+  },
+  "seed_id": "ct-061"
+ },
+ {
+  "company_seed_id": "co-028",
+  "properties": {
+   "country": "",
+   "email": "farid.marlowe@mossbridgesoftware.example.com",
+   "firstname": "Farid",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Marlowe",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0111",
+   "state": "IL"
+  },
+  "seed_id": "ct-062"
+ },
+ {
+  "company_seed_id": "co-002",
+  "properties": {
+   "country": "Canada",
+   "email": "michael.castellan@elmcrestsystems.example.com",
+   "firstname": "Michael",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Castellan",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0167",
+   "state": ""
+  },
+  "seed_id": "ct-063"
+ },
+ {
+  "company_seed_id": "co-020",
+  "properties": {
+   "country": "",
+   "email": "daniel.oakridge@harrowgatesystems.example.com",
+   "firstname": "Daniel",
+   "jobtitle": "director marketing",
+   "lastname": "Oakridge",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0107",
+   "state": "GA"
+  },
+  "seed_id": "ct-064"
+ },
+ {
+  "company_seed_id": "co-002",
+  "properties": {
+   "country": "U.S.",
+   "email": "farid.jessop@elmcrestsystems.example.com",
+   "firstname": "Farid",
+   "jobtitle": "vp of sales",
+   "lastname": "Jessop",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0138",
+   "state": "IL"
+  },
+  "seed_id": "ct-065"
+ },
+ {
+  "company_seed_id": "co-027",
+  "properties": {
+   "country": "USA",
+   "email": "zainab.nakamura@juniperlysoftware.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "Head of Revenue Operations",
+   "lastname": "Nakamura",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0186",
+   "state": "CA"
+  },
+  "seed_id": "ct-066"
+ },
+ {
+  "company_seed_id": "co-015",
+  "properties": {
+   "country": "United States",
+   "email": "greta.calloway@ivyborneworks.example.com",
+   "firstname": "Greta",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Calloway",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0111",
+   "state": "WA"
+  },
+  "seed_id": "ct-067"
+ },
+ {
+  "company_seed_id": "co-014",
+  "properties": {
+   "country": "United States of America",
+   "email": "rebecca.gupta@umberfieldlabs.example.com",
+   "firstname": "Rebecca",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Gupta",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "2065550181",
+   "state": "WA"
+  },
+  "seed_id": "ct-068"
+ },
+ {
+  "company_seed_id": "co-026",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "ines.janssen@dunmoorworks.example.com",
+   "firstname": "Ines",
+   "jobtitle": "",
+   "lastname": "Janssen",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0144",
+   "state": ""
+  },
+  "seed_id": "ct-069"
+ },
+ {
+  "company_seed_id": "co-033",
+  "properties": {
+   "country": "United States",
+   "email": "christopher.yarrow@cobaltinelabs.example.com",
+   "firstname": "Christopher",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Yarrow",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0102",
+   "state": "NY"
+  },
+  "seed_id": "ct-070"
+ },
+ {
+  "company_seed_id": "co-044",
+  "properties": {
+   "country": "us",
+   "email": "amara.bhatt@pinecroftercloud.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Bhatt",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(415) 555-0139",
+   "state": "CA"
+  },
+  "seed_id": "ct-071"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "country": "",
+   "email": "noor.kingsley@harrowgatesoftware.example.com",
+   "firstname": "Noor",
+   "jobtitle": "Sales Ops Manager",
+   "lastname": "Kingsley",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0122",
+   "state": ""
+  },
+  "seed_id": "ct-072"
+ },
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "country": "us",
+   "email": "jonathan.quinlan@oakenshawanalytics.example.com",
+   "firstname": "Jonathan",
+   "jobtitle": "Demand Gen Manager",
+   "lastname": "Quinlan",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0195",
+   "state": "MA"
+  },
+  "seed_id": "ct-073"
+ },
+ {
+  "company_seed_id": "co-014",
+  "properties": {
+   "country": "U.S.",
+   "email": "ananya.whitcombe@umberfieldlabs.example.com",
+   "firstname": "Ananya",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0112",
+   "state": "MA"
+  },
+  "seed_id": "ct-074"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "",
+   "email": "ravi.moreau@mailbox-demo.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "vp of sales",
+   "lastname": "Moreau",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0173",
+   "state": "TX"
+  },
+  "seed_id": "ct-075"
+ },
+ {
+  "company_seed_id": "co-012",
+  "properties": {
+   "country": "united kingdom",
+   "email": "callum.castellan@harrowgateanalytics.example.com",
+   "firstname": "Callum",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Castellan",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "4155550188",
+   "state": ""
+  },
+  "seed_id": "ct-076"
+ },
+ {
+  "company_seed_id": "co-011",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "jonathan.underhill@larkspirecloud.example.com",
+   "firstname": "Jonathan",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0192",
+   "state": ""
+  },
+  "seed_id": "ct-077"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "United States",
+   "email": "leila.gupta@mailbox-demo.example.com",
+   "firstname": "Leila",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Gupta",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "4045550128",
+   "state": "Ga."
+  },
+  "seed_id": "ct-078"
+ },
+ {
+  "company_seed_id": "co-040",
+  "properties": {
+   "country": "United States",
+   "email": "priya.kingsley@fernhollowsystems.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Kingsley",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "404.555.0116",
+   "state": "ga"
+  },
+  "seed_id": "ct-079"
+ },
+ {
+  "company_seed_id": "co-045",
+  "properties": {
+   "country": "us",
+   "email": "jonathan.vandermeer@juniperlyanalytics.example.com",
+   "firstname": "Jonathan",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Vandermeer",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0194",
+   "state": "CA"
+  },
+  "seed_id": "ct-080"
+ },
+ {
+  "company_seed_id": "co-017",
+  "properties": {
+   "country": "United States",
+   "email": "tomas.underhill@glimmertonsystems.example.com",
+   "firstname": "Tomas",
+   "jobtitle": "",
+   "lastname": "Underhill",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0189",
+   "state": "NY"
+  },
+  "seed_id": "ct-081"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "country": "United States",
+   "email": "hiro.hartwell@harrowgatesoftware.example.com",
+   "firstname": "Hiro",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Hartwell",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0196",
+   "state": "IL"
+  },
+  "seed_id": "ct-082"
+ },
+ {
+  "company_seed_id": "co-014",
+  "properties": {
+   "country": "Canada",
+   "email": "sven.eze@umberfieldlabs.example.com",
+   "firstname": "Sven",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Eze",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "647.555.0102",
+   "state": ""
+  },
+  "seed_id": "ct-083"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "country": "U.S.",
+   "email": "alexander.northcott@pinecrofterlabs.example.com",
+   "firstname": "Alexander",
+   "jobtitle": "sales ops mgr",
+   "lastname": "Northcott",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0137",
+   "state": "GA"
+  },
+  "seed_id": "ct-084"
+ },
+ {
+  "company_seed_id": "co-049",
+  "properties": {
+   "country": "United States",
+   "email": "diego.castellan@kestrelmoorsoftware.example.com",
+   "firstname": "Diego",
+   "jobtitle": "VP of Sales",
+   "lastname": "Castellan",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "212.555.0183",
+   "state": "ny"
+  },
+  "seed_id": "ct-085"
+ },
+ {
+  "company_seed_id": "co-051",
+  "properties": {
+   "country": "United States of America",
+   "email": "tomas.haddad@elmcrestcloud.example.com",
+   "firstname": "Tomas",
+   "jobtitle": "VP of Sales",
+   "lastname": "Haddad",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415 555 0190",
+   "state": "CA"
+  },
+  "seed_id": "ct-086"
+ },
+ {
+  "company_seed_id": "co-010",
+  "properties": {
+   "country": "United States",
+   "email": "william.hartwell@umberfieldworks.example.com",
+   "firstname": "William",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Hartwell",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(206) 555-0124",
+   "state": "Wash."
+  },
+  "seed_id": "ct-087"
+ },
+ {
+  "company_seed_id": "co-018",
+  "properties": {
+   "country": "USA",
+   "email": "farid.lindqvist@mossbridgecloud.example.com",
+   "firstname": "Farid",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Lindqvist",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0152",
+   "state": "GA"
+  },
+  "seed_id": "ct-088"
+ },
+ {
+  "company_seed_id": "co-052",
+  "properties": {
+   "country": "Canada",
+   "email": "zainab.eastwick@saltmarshanalytics.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Eastwick",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "6475550114",
+   "state": ""
+  },
+  "seed_id": "ct-089"
+ },
+ {
+  "company_seed_id": "co-037",
+  "properties": {
+   "country": "Canada",
+   "email": "jonathan.haddad@cobaltineanalytics.example.com",
+   "firstname": "Jonathan",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Haddad",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0102",
+   "state": ""
+  },
+  "seed_id": "ct-090"
+ },
+ {
+  "company_seed_id": "co-032",
+  "properties": {
+   "country": "Great Britain",
+   "email": "wei.hartwell@elmcrestlabs.example.com",
+   "firstname": "Wei",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Hartwell",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0166",
+   "state": ""
+  },
+  "seed_id": "ct-091"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "ravi.ingram@pinecrofterlabs.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Ingram",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0155",
+   "state": ""
+  },
+  "seed_id": "ct-092"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "country": "Canada ",
+   "email": "amara.northcott@pinecrofterlabs.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Chief Revenue Officer (CRO)",
+   "lastname": "Northcott",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0185",
+   "state": ""
+  },
+  "seed_id": "ct-093"
+ },
+ {
+  "company_seed_id": "co-013",
+  "properties": {
+   "country": "United States",
+   "email": "hana.abara@larkspiresystems.example.com",
+   "firstname": "Hana",
+   "jobtitle": "",
+   "lastname": "Abara",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0141",
+   "state": "IL"
+  },
+  "seed_id": "ct-094"
+ },
+ {
+  "company_seed_id": "co-033",
+  "properties": {
+   "country": "",
+   "email": "ananya.jessop@cobaltinelabs.example.com",
+   "firstname": "Ananya",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Jessop",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0134",
+   "state": "GA"
+  },
+  "seed_id": "ct-095"
+ },
+ {
+  "company_seed_id": "co-016",
+  "properties": {
+   "country": "United States",
+   "email": "ravi.janssen@harrowgateworks.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Janssen",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0129",
+   "state": "NY"
+  },
+  "seed_id": "ct-096"
+ },
+ {
+  "company_seed_id": "co-053",
+  "properties": {
+   "country": "United States",
+   "email": "marisol.underhill@kestrelmoorcloud.example.com",
+   "firstname": "Marisol",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Underhill",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617 555 0162",
+   "state": "Massachusetts"
+  },
+  "seed_id": "ct-097"
+ },
+ {
+  "company_seed_id": "co-014",
+  "properties": {
+   "country": "United States",
+   "email": "greta.thackeray@umberfieldlabs.example.com",
+   "firstname": "Greta",
+   "jobtitle": "VP of Sales",
+   "lastname": "Thackeray",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(415) 555-0140",
+   "state": "Calif."
+  },
+  "seed_id": "ct-098"
+ },
+ {
+  "company_seed_id": "co-036",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "kwame.bhatt@juniperlylabs.example.com",
+   "firstname": "Kwame",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Bhatt",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0179",
+   "state": ""
+  },
+  "seed_id": "ct-099"
+ },
+ {
+  "company_seed_id": "co-031",
+  "properties": {
+   "country": "United States",
+   "email": "mei.northcott@fernhollowlabs.example.com",
+   "firstname": "Mei",
+   "jobtitle": "",
+   "lastname": "Northcott",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0130",
+   "state": "MA"
+  },
+  "seed_id": "ct-100"
+ },
+ {
+  "company_seed_id": "co-012",
+  "properties": {
+   "country": "U.S.",
+   "email": "amara.dunleavy@harrowgateanalytics.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Dunleavy",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0150",
+   "state": "GA"
+  },
+  "seed_id": "ct-101"
+ },
+ {
+  "company_seed_id": "co-049",
+  "properties": {
+   "country": "United States of America",
+   "email": "lucia.haddad@kestrelmoorsoftware.example.com",
+   "firstname": "Lucia",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Haddad",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0195",
+   "state": "IL"
+  },
+  "seed_id": "ct-102"
+ },
+ {
+  "company_seed_id": "co-041",
+  "properties": {
+   "country": "United States",
+   "email": "noor.janssen@brindlewoodsystems.example.com",
+   "firstname": "Noor",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Janssen",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(212) 555-0189",
+   "state": "N.Y."
+  },
+  "seed_id": "ct-103"
+ },
+ {
+  "company_seed_id": "co-019",
+  "properties": {
+   "country": "United States",
+   "email": "zainab.jessop@thistledownanalytics.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Jessop",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0108",
+   "state": "GA"
+  },
+  "seed_id": "ct-104"
+ },
+ {
+  "company_seed_id": "co-019",
+  "properties": {
+   "country": "United States",
+   "email": "amara.eastwick@thistledownanalytics.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Eastwick",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "415.555.0148",
+   "state": "ca"
+  },
+  "seed_id": "ct-105"
+ },
+ {
+  "company_seed_id": "co-047",
+  "properties": {
+   "country": "United States of America",
+   "email": "marisol.stanhope@ravenmeresoftware.example.com",
+   "firstname": "Marisol",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Stanhope",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0133",
+   "state": "TX"
+  },
+  "seed_id": "ct-106"
+ },
+ {
+  "company_seed_id": "co-053",
+  "properties": {
+   "country": "United States of America",
+   "email": "matthew.aldermere@kestrelmoorcloud.example.com",
+   "firstname": "Matthew",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Aldermere",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0148",
+   "state": "CO"
+  },
+  "seed_id": "ct-107"
+ },
+ {
+  "company_seed_id": "co-053",
+  "properties": {
+   "country": "United States of America",
+   "email": "kwame.whitcombe@kestrelmoorcloud.example.com",
+   "firstname": "Kwame",
+   "jobtitle": "Chief Revenue Officer (CRO)",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0199",
+   "state": "TX"
+  },
+  "seed_id": "ct-108"
+ },
+ {
+  "company_seed_id": "co-023",
+  "properties": {
+   "country": "",
+   "email": "priya.moreau@dunmoorcloud.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Moreau",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0105",
+   "state": "GA"
+  },
+  "seed_id": "ct-109"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "country": "USA",
+   "email": "ines.calloway@harrowgatesoftware.example.com",
+   "firstname": "Ines",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Calloway",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0154",
+   "state": "GA"
+  },
+  "seed_id": "ct-110"
+ },
+ {
+  "company_seed_id": "co-044",
+  "properties": {
+   "country": "Canada",
+   "email": "amara.ingram@pinecroftercloud.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Ingram",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0116",
+   "state": ""
+  },
+  "seed_id": "ct-111"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "U.S.",
+   "email": "priya.whitcombe@mailbox-demo.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0127",
+   "state": "TX"
+  },
+  "seed_id": "ct-112"
+ },
+ {
+  "company_seed_id": "co-006",
+  "properties": {
+   "country": "United States",
+   "email": "yusuf.whitcombe@elmcrestanalytics.example.com",
+   "firstname": "Yusuf",
+   "jobtitle": "VP of Sales",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "206.555.0196",
+   "state": "Wash."
+  },
+  "seed_id": "ct-113"
+ },
+ {
+  "company_seed_id": "co-039",
+  "properties": {
+   "country": "USA",
+   "email": "amara.northcott@oakenshawsoftware.example.com",
+   "firstname": "Amara",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Northcott",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(206) 555-0191",
+   "state": "WA"
+  },
+  "seed_id": "ct-114"
+ },
+ {
+  "company_seed_id": "co-037",
+  "properties": {
+   "country": "United States",
+   "email": "michael.galloway@cobaltineanalytics.example.com",
+   "firstname": "Michael",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Galloway",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0132",
+   "state": "IL"
+  },
+  "seed_id": "ct-115"
+ },
+ {
+  "company_seed_id": "co-027",
+  "properties": {
+   "country": "United States",
+   "email": "kwame.bhatt@juniperlysoftware.example.com",
+   "firstname": "Kwame",
+   "jobtitle": "Marketing Director",
+   "lastname": "",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0191",
+   "state": "TX"
+  },
+  "seed_id": "ct-116"
+ },
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "country": "United States",
+   "email": "robert.oakridge@oakenshawanalytics.example.com",
+   "firstname": "Robert",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Oakridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0198",
+   "state": "IL"
+  },
+  "seed_id": "ct-117"
+ },
+ {
+  "company_seed_id": "co-018",
+  "properties": {
+   "country": "United States",
+   "email": "hana.iyer@mossbridgecloud.example.com",
+   "firstname": "Hana",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Iyer",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "206.555.0135",
+   "state": "Wash."
+  },
+  "seed_id": "ct-118"
+ },
+ {
+  "company_seed_id": "co-027",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "nicholas.kowalczyk@juniperlysoftware.example.com",
+   "firstname": "Nicholas",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Kowalczyk",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0124",
+   "state": ""
+  },
+  "seed_id": "ct-119"
+ },
+ {
+  "company_seed_id": "co-033",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "greta.northcott@cobaltinelabs.example.com",
+   "firstname": "Greta",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Northcott",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "415.555.0115",
+   "state": ""
+  },
+  "seed_id": "ct-120"
+ },
+ {
+  "company_seed_id": "co-024",
+  "properties": {
+   "country": "USA",
+   "email": "matthew.kingsley@glimmertoncloud.example.com",
+   "firstname": "Matthew",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Kingsley",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0162",
+   "state": "TX"
+  },
+  "seed_id": "ct-121"
+ },
+ {
+  "company_seed_id": "co-023",
+  "properties": {
+   "country": "USA",
+   "email": "matthew.ingram@dunmoorcloud.example.com",
+   "firstname": "Matthew",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Ingram",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404 555 0131",
+   "state": "GA"
+  },
+  "seed_id": "ct-122"
+ },
+ {
+  "company_seed_id": "co-030",
+  "properties": {
+   "country": "U.S.",
+   "email": "wei.nakamura@umberfieldanalytics.example.com",
+   "firstname": "Wei",
+   "jobtitle": "head of revops",
+   "lastname": "Nakamura",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0154",
+   "state": "CO"
+  },
+  "seed_id": "ct-123"
+ },
+ {
+  "company_seed_id": "co-046",
+  "properties": {
+   "country": "Canada",
+   "email": "nicholas.kingsley@larkspiresoftware.example.com",
+   "firstname": "Nicholas",
+   "jobtitle": "demand gen mgr",
+   "lastname": "",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0126",
+   "state": ""
+  },
+  "seed_id": "ct-124"
+ },
+ {
+  "company_seed_id": "co-020",
+  "properties": {
+   "country": "United States",
+   "email": "ines.northcott@harrowgatesystems.example.com",
+   "firstname": "Ines",
+   "jobtitle": "",
+   "lastname": "Northcott",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0164",
+   "state": "GA"
+  },
+  "seed_id": "ct-125"
+ },
+ {
+  "company_seed_id": "co-024",
+  "properties": {
+   "country": "United States",
+   "email": "zainab.okafor@glimmertoncloud.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Okafor",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "512.555.0162",
+   "state": "Texas"
+  },
+  "seed_id": "ct-126"
+ },
+ {
+  "company_seed_id": "co-014",
+  "properties": {
+   "country": "",
+   "email": "ravi.hartwell@umberfieldlabs.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Hartwell",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0126",
+   "state": "CA"
+  },
+  "seed_id": "ct-127"
+ },
+ {
+  "company_seed_id": "co-046",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "priya.quinlan@larkspiresoftware.example.com",
+   "firstname": "Priya",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0173",
+   "state": ""
+  },
+  "seed_id": "ct-128"
+ },
+ {
+  "company_seed_id": "co-045",
+  "properties": {
+   "country": "",
+   "email": "diego.yarrow@juniperlyanalytics.example.com",
+   "firstname": "Diego",
+   "jobtitle": "vp of sales",
+   "lastname": "Yarrow",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0199",
+   "state": ""
+  },
+  "seed_id": "ct-129"
+ },
+ {
+  "company_seed_id": "co-038",
+  "properties": {
+   "country": "United States",
+   "email": "ravi.bastion@ravenmereanalytics.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Bastion",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(312) 555-0150",
+   "state": "il"
+  },
+  "seed_id": "ct-130"
+ },
+ {
+  "company_seed_id": "co-011",
+  "properties": {
+   "country": "United States",
+   "email": "hana.oakridge@larkspirecloud.example.com",
+   "firstname": "Hana",
+   "jobtitle": "",
+   "lastname": "Oakridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0134",
+   "state": "IL"
+  },
+  "seed_id": "ct-131"
+ },
+ {
+  "company_seed_id": "co-018",
+  "properties": {
+   "country": "United States",
+   "email": "rebecca.northcott@mossbridgecloud.example.com",
+   "firstname": "Rebecca",
+   "jobtitle": "",
+   "lastname": "Northcott",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0153",
+   "state": "GA"
+  },
+  "seed_id": "ct-132"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "United States",
+   "email": "omar.eze@mailbox-demo.example.com",
+   "firstname": "Omar",
+   "jobtitle": "",
+   "lastname": "Eze",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0131",
+   "state": "CA"
+  },
+  "seed_id": "ct-133"
+ },
+ {
+  "company_seed_id": "co-030",
+  "properties": {
+   "country": "Canada",
+   "email": "farid.calloway@umberfieldanalytics.example.com",
+   "firstname": "Farid",
+   "jobtitle": "",
+   "lastname": "Calloway",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0147",
+   "state": ""
+  },
+  "seed_id": "ct-134"
+ },
+ {
+  "company_seed_id": "co-026",
+  "properties": {
+   "country": "USA",
+   "email": "greta.fontaine@dunmoorworks.example.com",
+   "firstname": "Greta",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Fontaine",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0189",
+   "state": "NY"
+  },
+  "seed_id": "ct-135"
+ },
+ {
+  "company_seed_id": "co-012",
+  "properties": {
+   "country": "United States",
+   "email": "ravi.rosethorn@harrowgateanalytics.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Rosethorn",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "(415) 555-0170",
+   "state": "ca"
+  },
+  "seed_id": "ct-136"
+ },
+ {
+  "company_seed_id": "co-023",
+  "properties": {
+   "country": "us",
+   "email": "ravi.quinlan@dunmoorcloud.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Quinlan",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0123",
+   "state": "MA"
+  },
+  "seed_id": "ct-137"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "United States",
+   "email": "farid.eze@mailbox-demo.example.com",
+   "firstname": "Farid",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Eze",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "617.555.0165",
+   "state": "Massachusetts"
+  },
+  "seed_id": "ct-138"
+ },
+ {
+  "company_seed_id": "co-030",
+  "properties": {
+   "country": "USA",
+   "email": "farid.stanhope@umberfieldanalytics.example.com",
+   "firstname": "Farid",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Stanhope",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0157",
+   "state": "TX"
+  },
+  "seed_id": "ct-139"
+ },
+ {
+  "company_seed_id": "co-025",
+  "properties": {
+   "country": "",
+   "email": "hiro.penhallow@cobaltineworks.example.com",
+   "firstname": "Hiro",
+   "jobtitle": "CRO",
+   "lastname": "Penhallow",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0148",
+   "state": "GA"
+  },
+  "seed_id": "ct-140"
+ },
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "country": "",
+   "email": "robert.okafor@oakenshawanalytics.example.com",
+   "firstname": "Robert",
+   "jobtitle": "vp of sales",
+   "lastname": "Okafor",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0121",
+   "state": "TX"
+  },
+  "seed_id": "ct-141"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "country": "U.S.",
+   "email": "christopher.jessop@harrowgatesoftware.example.com",
+   "firstname": "Christopher",
+   "jobtitle": "sales ops mgr",
+   "lastname": "Jessop",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0106",
+   "state": "GA"
+  },
+  "seed_id": "ct-142"
+ },
+ {
+  "company_seed_id": "co-035",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "katherine.haddad@quillbrookanalytics.example.com",
+   "firstname": "Katherine",
+   "jobtitle": "Director of Marketing",
+   "lastname": "",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0169",
+   "state": ""
+  },
+  "seed_id": "ct-143"
+ },
+ {
+  "company_seed_id": "co-047",
+  "properties": {
+   "country": "U.K.",
+   "email": "yusuf.nakamura@ravenmeresoftware.example.com",
+   "firstname": "Yusuf",
+   "jobtitle": "VP of Sales",
+   "lastname": "Nakamura",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0137",
+   "state": ""
+  },
+  "seed_id": "ct-144"
+ },
+ {
+  "company_seed_id": "co-007",
+  "properties": {
+   "country": "United States",
+   "email": "katherine.abara@brindlewoodlabs.example.com",
+   "firstname": "Katherine",
+   "jobtitle": "VP of Sales",
+   "lastname": "Abara",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0156",
+   "state": "GA"
+  },
+  "seed_id": "ct-145"
+ },
+ {
+  "company_seed_id": "co-036",
+  "properties": {
+   "country": "",
+   "email": "ines.yarrow@juniperlylabs.example.com",
+   "firstname": "Ines",
+   "jobtitle": "Revenue Ops Head",
+   "lastname": "Yarrow",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0174",
+   "state": "WA"
+  },
+  "seed_id": "ct-146"
+ },
+ {
+  "company_seed_id": "co-009",
+  "properties": {
+   "country": "",
+   "email": "leila.lockridge@ivybornelabs.example.com",
+   "firstname": "Leila",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Lockridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0175",
+   "state": ""
+  },
+  "seed_id": "ct-147"
+ },
+ {
+  "company_seed_id": "co-015",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "wei.lockridge@ivyborneworks.example.com",
+   "firstname": "Wei",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Lockridge",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "415.555.0140",
+   "state": ""
+  },
+  "seed_id": "ct-148"
+ },
+ {
+  "company_seed_id": "co-003",
+  "properties": {
+   "country": "",
+   "email": "noor.haddad@kestrelmoorlabs.example.com",
+   "firstname": "Noor",
+   "jobtitle": "director marketing",
+   "lastname": "Haddad",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0125",
+   "state": ""
+  },
+  "seed_id": "ct-149"
+ },
+ {
+  "company_seed_id": "co-011",
+  "properties": {
+   "country": "United States of America",
+   "email": "amara.calloway@larkspirecloud.example.com",
+   "firstname": "Amara",
+   "jobtitle": "VP of Sales",
+   "lastname": "Calloway",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0153",
+   "state": "WA"
+  },
+  "seed_id": "ct-150"
+ },
+ {
+  "company_seed_id": "co-049",
+  "properties": {
+   "country": "United States",
+   "email": "mei.gupta@kestrelmoorsoftware.example.com",
+   "firstname": "Mei",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Gupta",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0180",
+   "state": "WA"
+  },
+  "seed_id": "ct-151"
+ },
+ {
+  "company_seed_id": "co-059",
+  "properties": {
+   "country": "",
+   "email": "greta.yarrow@ravenmereworks.example.com",
+   "firstname": "Greta",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Yarrow",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0174",
+   "state": "CA"
+  },
+  "seed_id": "ct-152"
+ },
+ {
+  "company_seed_id": null,
+  "properties": {
+   "country": "United States",
+   "email": "wei.penhallow@mailbox-demo.example.com",
+   "firstname": "Wei",
+   "jobtitle": "",
+   "lastname": "Penhallow",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0164",
+   "state": "MA"
+  },
+  "seed_id": "ct-153"
+ },
+ {
+  "company_seed_id": "co-057",
+  "properties": {
+   "country": "United States",
+   "email": "noor.castellan@saltmarshsystems.example.com",
+   "firstname": "Noor",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Castellan",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0106",
+   "state": "MA"
+  },
+  "seed_id": "ct-154"
+ },
+ {
+  "company_seed_id": "co-002",
+  "properties": {
+   "country": "Canada",
+   "email": "ravi.castellan@elmcrestsystems.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Castellan",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647 555 0182",
+   "state": ""
+  },
+  "seed_id": "ct-155"
+ },
+ {
+  "company_seed_id": "co-056",
+  "properties": {
+   "country": "United States",
+   "email": "aisha.castellan@dunmoorsystems.example.com",
+   "firstname": "Aisha",
+   "jobtitle": "",
+   "lastname": "Castellan",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0180",
+   "state": "GA"
+  },
+  "seed_id": "ct-156"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "country": "us",
+   "email": "daniel.northcott@harrowgatesoftware.example.com",
+   "firstname": "Daniel",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Northcott",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0141",
+   "state": "NY"
+  },
+  "seed_id": "ct-157"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "country": "U.S.",
+   "email": "william.yarrow@pinecrofterlabs.example.com",
+   "firstname": "William",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Yarrow",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212 555 0148",
+   "state": "NY"
+  },
+  "seed_id": "ct-158"
+ },
+ {
+  "company_seed_id": "co-042",
+  "properties": {
+   "country": "United States",
+   "email": "alexander.delgado@thistledownsystems.example.com",
+   "firstname": "Alexander",
+   "jobtitle": "",
+   "lastname": "Delgado",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 303-555-0164",
+   "state": "CO"
+  },
+  "seed_id": "ct-159"
+ },
+ {
+  "company_seed_id": "co-015",
+  "properties": {
+   "country": "Canada",
+   "email": "ananya.moreau@ivyborneworks.example.com",
+   "firstname": "Ananya",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Moreau",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647 555 0183",
+   "state": ""
+  },
+  "seed_id": "ct-160"
+ },
+ {
+  "company_seed_id": "co-060",
+  "properties": {
+   "country": "United States",
+   "email": "marisol.quinlan@cobaltinecloud.example.com",
+   "firstname": "Marisol",
+   "jobtitle": "Demand Generation Manager",
+   "lastname": "Quinlan",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0156",
+   "state": "WA"
+  },
+  "seed_id": "ct-161"
+ },
+ {
+  "company_seed_id": "co-015",
+  "properties": {
+   "country": "",
+   "email": "callum.quinlan@ivyborneworks.example.com",
+   "firstname": "Callum",
+   "jobtitle": "VP of Sales",
+   "lastname": "Quinlan",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0196",
+   "state": "MA"
+  },
+  "seed_id": "ct-162"
+ },
+ {
+  "company_seed_id": "co-010",
+  "properties": {
+   "country": "United States",
+   "email": "noor.thackeray@umberfieldworks.example.com",
+   "firstname": "Noor",
+   "jobtitle": "Sales Operations Manager",
+   "lastname": "Thackeray",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0123",
+   "state": "GA"
+  },
+  "seed_id": "ct-163"
+ },
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "country": "United States of America",
+   "email": "ananya.yarrow@oakenshawanalytics.example.com",
+   "firstname": "Ananya",
+   "jobtitle": "Dir. Marketing",
+   "lastname": "Yarrow",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0188",
+   "state": "WA"
+  },
+  "seed_id": "ct-164"
+ },
+ {
+  "company_seed_id": "co-011",
+  "properties": {
+   "country": "United States",
+   "email": "wei.whitcombe@larkspirecloud.example.com",
+   "firstname": "Wei",
+   "jobtitle": "Head of RevOps",
+   "lastname": "Whitcombe",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0117",
+   "state": "GA"
+  },
+  "seed_id": "ct-165"
+ },
+ {
+  "company_seed_id": "co-010",
+  "properties": {
+   "country": "United States",
+   "email": "yusuf.penhallow@umberfieldworks.example.com",
+   "firstname": "Yusuf",
+   "jobtitle": "",
+   "lastname": "Penhallow",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0198",
+   "state": "WA"
+  },
+  "seed_id": "ct-166"
+ },
+ {
+  "company_seed_id": "co-060",
+  "properties": {
+   "country": "Great Britain",
+   "email": "elizabeth.ingram@cobaltinecloud.example.com",
+   "firstname": "Elizabeth",
+   "jobtitle": "Chief Revenue Officer",
+   "lastname": "Ingram",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0199",
+   "state": ""
+  },
+  "seed_id": "ct-167"
+ },
+ {
+  "company_seed_id": "co-029",
+  "properties": {
+   "country": "Canada",
+   "email": "elizabeth.eze@brindlewoodworks.example.com",
+   "firstname": "Elizabeth",
+   "jobtitle": "",
+   "lastname": "Eze",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0191",
+   "state": ""
+  },
+  "seed_id": "ct-168"
+ },
+ {
+  "company_seed_id": "co-007",
+  "properties": {
+   "country": "United States",
+   "email": "sven.delgado@brindlewoodlabs.example.com",
+   "firstname": "Sven",
+   "jobtitle": "",
+   "lastname": "Delgado",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0116",
+   "state": "CA"
+  },
+  "seed_id": "ct-169"
+ },
+ {
+  "company_seed_id": "co-059",
+  "properties": {
+   "country": "United States",
+   "email": "greta.calloway@ravenmereworks.example.com",
+   "firstname": "Greta",
+   "jobtitle": "Director of Marketing",
+   "lastname": "Calloway",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0155",
+   "state": "TX"
+  },
+  "seed_id": "ct-170"
+ },
+ {
+  "company_seed_id": "co-044",
+  "properties": {
+   "country": "Canada",
+   "email": "aingram@pinecroftercloud.example.com",
+   "firstname": "Amara",
+   "jobtitle": "",
+   "lastname": "Ingram",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0116",
+   "state": ""
+  },
+  "seed_id": "ct-171"
+ },
+ {
+  "company_seed_id": "co-049",
+  "properties": {
+   "country": "United States",
+   "email": "mgupta@kestrelmoorsoftware.example.com",
+   "firstname": "Mei",
+   "jobtitle": "",
+   "lastname": "Gupta",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0180",
+   "state": "WA"
+  },
+  "seed_id": "ct-172"
+ },
+ {
+  "company_seed_id": "co-034",
+  "properties": {
+   "country": "United States",
+   "email": "hhartwell@harrowgatesoftware.example.com",
+   "firstname": "Hiro",
+   "jobtitle": "",
+   "lastname": "Hartwell",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0196",
+   "state": "IL"
+  },
+  "seed_id": "ct-173"
+ },
+ {
+  "company_seed_id": "co-059",
+  "properties": {
+   "country": "United States",
+   "email": "gcalloway@ravenmereworks.example.com",
+   "firstname": "Greta",
+   "jobtitle": "",
+   "lastname": "Calloway",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0155",
+   "state": "TX"
+  },
+  "seed_id": "ct-174"
+ },
+ {
+  "company_seed_id": "co-018",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "dyarrow@mossbridgecloud.example.com",
+   "firstname": "Diego",
+   "jobtitle": "",
+   "lastname": "Yarrow",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0196",
+   "state": ""
+  },
+  "seed_id": "ct-175"
+ },
+ {
+  "company_seed_id": "co-040",
+  "properties": {
+   "country": "United States",
+   "email": "mnakamura@fernhollowsystems.example.com",
+   "firstname": "Marisol",
+   "jobtitle": "",
+   "lastname": "Nakamura",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0180",
+   "state": "WA"
+  },
+  "seed_id": "ct-176"
+ },
+ {
+  "company_seed_id": "co-015",
+  "properties": {
+   "country": "United States",
+   "email": "gcalloway@ivyborneworks.example.com",
+   "firstname": "Greta",
+   "jobtitle": "",
+   "lastname": "Calloway",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0111",
+   "state": "WA"
+  },
+  "seed_id": "ct-177"
+ },
+ {
+  "company_seed_id": "co-060",
+  "properties": {
+   "country": "United States",
+   "email": "mquinlan@cobaltinecloud.example.com",
+   "firstname": "Marisol",
+   "jobtitle": "",
+   "lastname": "Quinlan",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0156",
+   "state": "WA"
+  },
+  "seed_id": "ct-178"
+ },
+ {
+  "company_seed_id": "co-057",
+  "properties": {
+   "country": "United States",
+   "email": "ncastellan@saltmarshsystems.example.com",
+   "firstname": "Noor",
+   "jobtitle": "",
+   "lastname": "Castellan",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0106",
+   "state": "MA"
+  },
+  "seed_id": "ct-179"
+ },
+ {
+  "company_seed_id": "co-048",
+  "properties": {
+   "country": "United States",
+   "email": "okingsley@mossbridgeworks.example.com",
+   "firstname": "Omar",
+   "jobtitle": "",
+   "lastname": "Kingsley",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0154",
+   "state": "MA"
+  },
+  "seed_id": "ct-180"
+ },
+ {
+  "company_seed_id": "co-055",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "ringram@pinecrofterlabs.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "",
+   "lastname": "Ingram",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0155",
+   "state": ""
+  },
+  "seed_id": "ct-181"
+ },
+ {
+  "company_seed_id": "co-016",
+  "properties": {
+   "country": "United States",
+   "email": "rjanssen@harrowgateworks.example.com",
+   "firstname": "Ravi",
+   "jobtitle": "",
+   "lastname": "Janssen",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0129",
+   "state": "NY"
+  },
+  "seed_id": "ct-182"
+ },
+ {
+  "company_seed_id": "co-038",
+  "properties": {
+   "country": "United States",
+   "email": "cabara@ravenmereanalytics.example.com",
+   "firstname": "Callum",
+   "jobtitle": "",
+   "lastname": "Abara",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 617-555-0136",
+   "state": "MA"
+  },
+  "seed_id": "ct-183"
+ },
+ {
+  "company_seed_id": "co-058",
+  "properties": {
+   "country": "United States",
+   "email": "snakamura@nettlefoldworks.example.com",
+   "firstname": "Sven",
+   "jobtitle": "",
+   "lastname": "Nakamura",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 206-555-0137",
+   "state": "WA"
+  },
+  "seed_id": "ct-184"
+ },
+ {
+  "company_seed_id": "co-037",
+  "properties": {
+   "country": "Canada",
+   "email": "jon.haddad@cobaltineanalytics.example.com",
+   "firstname": "Jon",
+   "jobtitle": "",
+   "lastname": "Haddad",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0102",
+   "state": ""
+  },
+  "seed_id": "ct-185"
+ },
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "country": "Canada",
+   "email": "sam.fairbourne@oakenshawanalytics.example.com",
+   "firstname": "Sam",
+   "jobtitle": "",
+   "lastname": "Fairbourne",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0190",
+   "state": ""
+  },
+  "seed_id": "ct-186"
+ },
+ {
+  "company_seed_id": "co-037",
+  "properties": {
+   "country": "United States",
+   "email": "mike.galloway@cobaltineanalytics.example.com",
+   "firstname": "Mike",
+   "jobtitle": "",
+   "lastname": "Galloway",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0132",
+   "state": "IL"
+  },
+  "seed_id": "ct-187"
+ },
+ {
+  "company_seed_id": "co-021",
+  "properties": {
+   "country": "United States",
+   "email": "rob.oakridge@oakenshawanalytics.example.com",
+   "firstname": "Rob",
+   "jobtitle": "",
+   "lastname": "Oakridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 312-555-0198",
+   "state": "IL"
+  },
+  "seed_id": "ct-188"
+ },
+ {
+  "company_seed_id": "co-017",
+  "properties": {
+   "country": "Canada",
+   "email": "rob.lockridge@glimmertonsystems.example.com",
+   "firstname": "Rob",
+   "jobtitle": "",
+   "lastname": "Lockridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0192",
+   "state": ""
+  },
+  "seed_id": "ct-189"
+ },
+ {
+  "company_seed_id": "co-002",
+  "properties": {
+   "country": "Canada",
+   "email": "mike.castellan@elmcrestsystems.example.com",
+   "firstname": "Mike",
+   "jobtitle": "",
+   "lastname": "Castellan",
+   "lifecyclestage": "subscriber",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 647-555-0167",
+   "state": ""
+  },
+  "seed_id": "ct-190"
+ },
+ {
+  "company_seed_id": "co-027",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "nick.kowalczyk@juniperlysoftware.example.com",
+   "firstname": "Nick",
+   "jobtitle": "",
+   "lastname": "Kowalczyk",
+   "lifecyclestage": "customer",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0124",
+   "state": ""
+  },
+  "seed_id": "ct-191"
+ },
+ {
+  "company_seed_id": "co-033",
+  "properties": {
+   "country": "United States",
+   "email": "chris.yarrow@cobaltinelabs.example.com",
+   "firstname": "Chris",
+   "jobtitle": "",
+   "lastname": "Yarrow",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0102",
+   "state": "NY"
+  },
+  "seed_id": "ct-192"
+ },
+ {
+  "company_seed_id": "co-046",
+  "properties": {
+   "country": "United States",
+   "email": "nick.oakridge@larkspiresoftware.example.com",
+   "firstname": "Nick",
+   "jobtitle": "",
+   "lastname": "Oakridge",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 212-555-0110",
+   "state": "NY"
+  },
+  "seed_id": "ct-193"
+ },
+ {
+  "company_seed_id": "co-007",
+  "properties": {
+   "country": "United States",
+   "email": "kate.abara@brindlewoodlabs.example.com",
+   "firstname": "Kate",
+   "jobtitle": "",
+   "lastname": "Abara",
+   "lifecyclestage": "salesqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0156",
+   "state": "GA"
+  },
+  "seed_id": "ct-194"
+ },
+ {
+  "company_seed_id": "co-010",
+  "properties": {
+   "country": "United States",
+   "email": "noor.thackera@umberfieldworks.example.com",
+   "firstname": "Noor",
+   "jobtitle": "",
+   "lastname": "Thackera",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0123",
+   "state": "GA"
+  },
+  "seed_id": "ct-195"
+ },
+ {
+  "company_seed_id": "co-049",
+  "properties": {
+   "country": "United States",
+   "email": "greta.rosethor@kestrelmoorsoftware.example.com",
+   "firstname": "Greta",
+   "jobtitle": "",
+   "lastname": "Rosethor",
+   "lifecyclestage": "marketingqualifiedlead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0142",
+   "state": "CA"
+  },
+  "seed_id": "ct-196"
+ },
+ {
+  "company_seed_id": "co-011",
+  "properties": {
+   "country": "United States",
+   "email": "wei.whitcomb@larkspirecloud.example.com",
+   "firstname": "Wei",
+   "jobtitle": "",
+   "lastname": "Whitcomb",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0117",
+   "state": "GA"
+  },
+  "seed_id": "ct-197"
+ },
+ {
+  "company_seed_id": "co-036",
+  "properties": {
+   "country": "United Kingdom",
+   "email": "kwame.bhat@juniperlylabs.example.com",
+   "firstname": "Kwame",
+   "jobtitle": "",
+   "lastname": "Bhat",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 415-555-0179",
+   "state": ""
+  },
+  "seed_id": "ct-198"
+ },
+ {
+  "company_seed_id": "co-019",
+  "properties": {
+   "country": "United States",
+   "email": "zainab.jesso@thistledownanalytics.example.com",
+   "firstname": "Zainab",
+   "jobtitle": "",
+   "lastname": "Jesso",
+   "lifecyclestage": "opportunity",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 404-555-0108",
+   "state": "GA"
+  },
+  "seed_id": "ct-199"
+ },
+ {
+  "company_seed_id": "co-006",
+  "properties": {
+   "country": "United States",
+   "email": "amara.aldermer@elmcrestanalytics.example.com",
+   "firstname": "Amara",
+   "jobtitle": "",
+   "lastname": "Aldermer",
+   "lifecyclestage": "lead",
+   "pdy_seed_batch": "pdy-2026-11-22-a",
+   "phone": "+1 512-555-0176",
+   "state": "TX"
+  },
+  "seed_id": "ct-200"
+ }
+]

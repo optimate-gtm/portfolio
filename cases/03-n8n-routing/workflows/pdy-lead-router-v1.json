@@ -1,0 +1,404 @@
+{
+  "name": "PDY lead router v1",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Case 03 · n8n lead routing\nPellandry demo (fictional). Receives a lead by webhook, normalizes it, scores it with rules, assigns it round-robin to fictional reps and writes the result to a HubSpot developer test account.\n\n**Safe by default:** dry run unless the request says `dry_run=false` AND the Config node has `writeEnabled = true`. Every run, dry or not, first checks which HubSpot portal the token belongs to and stops if it is not the demo portal.\n\nScoring rules v1 approved 2026-11-22. Edit `industryTerms` in Config to change which industries score.",
+        "width": 760,
+        "height": 250
+      },
+      "id": "n-note1",
+      "name": "About",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -200,
+        -260
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "pdy-lead-router-v1",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "n-webhook",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "5b1f3a52-0c1e-4c7a-9d2e-3f6a8b7c1d01",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_ME",
+          "name": "PDY router header auth"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "n-config-a1",
+              "name": "config.expectedPortalId",
+              "value": "REPLACE_WITH_DEMO_PORTAL_ID",
+              "type": "string"
+            },
+            {
+              "id": "n-config-a2",
+              "name": "config.writeEnabled",
+              "value": false,
+              "type": "boolean"
+            },
+            {
+              "id": "n-config-a3",
+              "name": "config.batch",
+              "value": "routing-v1",
+              "type": "string"
+            },
+            {
+              "id": "n-config-a4",
+              "name": "config.industryTerms",
+              "value": "software,saas,cloud,data,analytics",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "n-config",
+      "name": "Config",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Case 03 / n8n lead routing. Pure lead normalization, no I/O.\n// Inlined into the n8n Code node by build/build_workflows.js. Keep it dependency-free: n8n's sandbox has no module loader.\nfunction normalizeLead(raw) {\n  raw = raw || {};\n  const str = (v) => (v === undefined || v === null ? '' : String(v)).replace(/\\s+/g, ' ').trim();\n  const titleCase = (v) => str(v).toLowerCase().replace(/(^|[\\s'-])([a-z])/g, (m, p, c) => p + c.toUpperCase());\n\n  let first = str(raw.first_name !== undefined ? raw.first_name : raw.firstname);\n  let last = str(raw.last_name !== undefined ? raw.last_name : raw.lastname);\n  if ((!first || !last) && raw.name) {\n    const parts = str(raw.name).split(' ');\n    first = first || parts.shift() || '';\n    last = last || parts.join(' ');\n  }\n\n  const email = str(raw.email).toLowerCase().replace(/\\s/g, '');\n  const emailValid = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);\n  const synthetic = emailValid && email.endsWith('.example.com');\n\n  const domain = str(raw.website || raw.domain).toLowerCase()\n    .replace(/^[a-z]+:\\/\\//, '').replace(/^www\\./, '').split(/[\\/?#]/)[0];\n\n  let employees = 0;\n  if (typeof raw.employees === 'number') {\n    employees = Number.isFinite(raw.employees) && raw.employees > 0 ? Math.floor(raw.employees) : 0;\n  } else {\n    const m = str(raw.employees).replace(/,/g, '').match(/\\d+/); // ranges use the lower bound\n    employees = m ? parseInt(m[0], 10) : 0;\n  }\n\n  const c = str(raw.country).toLowerCase().replace(/\\./g, '');\n  const countryMap = { us: 'US', usa: 'US', 'united states': 'US', uk: 'GB', gb: 'GB', 'united kingdom': 'GB', ca: 'CA', canada: 'CA' };\n  const country = countryMap[c] || str(raw.country).toUpperCase();\n\n  const s = str(raw.source).toLowerCase().replace(/[\\s-]+/g, '_');\n  let source = 'unknown';\n  if (s) {\n    if (/demo/.test(s)) source = 'demo_request';\n    else if (/pricing/.test(s)) source = 'pricing_page';\n    else if (/webinar/.test(s)) source = 'webinar';\n    else if (/content|ebook|whitepaper|download|guide/.test(s)) source = 'content_download';\n    else source = 'other';\n  }\n\n  const company = str(raw.company);\n  const issues = [];\n  if (!emailValid) issues.push('invalid_email');\n  else if (!synthetic) issues.push('non_synthetic_email');\n  if (!company) issues.push('missing_company');\n\n  return {\n    lead_id: str(raw.lead_id),\n    email,\n    first_name: titleCase(first),\n    last_name: titleCase(last),\n    company,\n    domain,\n    phone: str(raw.phone).replace(/[^\\d+]/g, ''),\n    title: str(raw.title),\n    industry: str(raw.industry).toLowerCase(),\n    employees,\n    country,\n    source,\n    flags: { emailValid, synthetic },\n    issues,\n  };\n}\n\nconst raw = $json.body || {};\n    return { json: { query: $json.query || {}, lead: normalizeLead(raw) } };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "n-normalize",
+      "name": "Normalize",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Case 03 / n8n lead routing. Rule-based lead score, 0-100. Weights approved by David 2026-11-22 (rules v1). Industry terms come from the Config node (config.industryTerms, comma-separated).\nfunction scoreLead(lead, opts) {\n  const terms = ((opts && opts.industryTerms !== undefined ? opts.industryTerms : 'software,saas,cloud,data,analytics') + '')\n    .split(',').map((x) => x.trim().toLowerCase()).filter(Boolean);\n  const t = lead.title || '';\n  let seniority = 0;\n  if (/\\b(chief|ceo|cro|cmo|cfo|coo|cto|founder|owner|president)\\b/i.test(t)) seniority = 25;\n  else if (/\\b(vp|vice president|head of)\\b/i.test(t)) seniority = 25;\n  else if (/\\bdirector\\b/i.test(t)) seniority = 20;\n  else if (/\\b(manager|lead)\\b/i.test(t)) seniority = 10;\n\n  const n = lead.employees || 0;\n  let size = 0;\n  if (n >= 501) size = 20;\n  else if (n >= 51) size = 25;\n  else if (n >= 11) size = 15;\n\n  const sourcePoints = { demo_request: 30, pricing_page: 20, webinar: 10, content_download: 5 };\n  const source = sourcePoints[lead.source] || 0;\n  const ind = (lead.industry || '').toLowerCase();\n  const industry = terms.some((x) => ind.indexOf(x) !== -1) ? 10 : 0;\n  const phone = lead.phone ? 5 : 0;\n  const domain = lead.domain ? 5 : 0;\n\n  const score = seniority + size + source + industry + phone + domain;\n  const tier = score >= 70 ? 'hot' : score >= 40 ? 'warm' : 'cold';\n  return { score, tier, breakdown: { seniority, size, source, industry, phone, domain }, rules_version: 'v1' };\n}\n\nreturn { json: { ...$json, scored: scoreLead($json.lead, { industryTerms: $('Config').item.json.config.industryTerms }) } };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "n-score",
+      "name": "Score",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Case 03 / n8n lead routing. Round-robin assignment to fictional reps with a Fallback queue. Pure: state in, state out.\nconst PDY_REPS = ['Avery Cole', 'Jordan Reyes', 'Sam Patel', 'Morgan Lee'];\nconst PDY_FALLBACK = 'Fallback';\nconst PDY_SEEN_CAP = 500;\nfunction routeLead(lead, state) {\n  const st = { counter: (state && state.counter) || 0, seen: Object.assign({}, state && state.seen) };\n  if (lead.issues.length) {\n    return { assignment: { rep: PDY_FALLBACK, reason: lead.issues[0], duplicate: false }, state: st };\n  }\n  const prior = st.seen[lead.email];\n  if (prior) {\n    return { assignment: { rep: prior, reason: 'duplicate_keeps_original_rep', duplicate: true }, state: st };\n  }\n  const rep = PDY_REPS[st.counter % PDY_REPS.length];\n  st.counter += 1;\n  st.seen[lead.email] = rep;\n  const keys = Object.keys(st.seen);\n  if (keys.length > PDY_SEEN_CAP) for (const k of keys.slice(0, keys.length - PDY_SEEN_CAP)) delete st.seen[k];\n  return { assignment: { rep, reason: 'round_robin', duplicate: false }, state: st };\n}\n\n// Round-robin state lives in workflow static data: persists for production (active) executions only.\n    const sd = $getWorkflowStaticData('global');\n    if (String($json.query.reset_state) === 'true' || !sd.rr) sd.rr = { counter: 0, seen: {} };\n    const r = routeLead($json.lead, sd.rr);\n    sd.rr = r.state;\n    return { json: { ...$json, assignment: r.assignment } };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "n-route",
+      "name": "Route",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Case 03 / n8n lead routing. Write decision and HubSpot batch-upsert body. Pure.\n// Order of checks matters: a lead that cannot be written safely is never written, whatever the switches say.\nfunction decideWrite(lead, assignment, dryRun, writeEnabled) {\n  if (!lead.flags.emailValid || !lead.flags.synthetic) return 'blocked';\n  if (assignment.duplicate) return 'duplicate_skipped';\n  if (dryRun) return 'dry_run';\n  if (writeEnabled !== true) return 'writes_disabled';\n  return 'write';\n}\nfunction buildUpsertBody(lead, scored, assignment, batch) {\n  const properties = {\n    email: lead.email,\n    firstname: lead.first_name,\n    lastname: lead.last_name,\n    company: lead.company,\n    jobtitle: lead.title,\n    pdy_test_batch: batch,\n    routing_score: String(scored.score),\n    routing_tier: scored.tier,\n    routing_assigned_rep: assignment.rep,\n    routing_reason: assignment.reason,\n  };\n  if (lead.phone) properties.phone = lead.phone;\n  return { inputs: [{ idProperty: 'email', id: lead.email, properties }] };\n}\n\nconst cfg = $('Config').item.json.config;\n    const q = $json.query || {};\n    const dryRun = String(q.dry_run === undefined ? 'true' : q.dry_run).toLowerCase() !== 'false';\n    const action = decideWrite($json.lead, $json.assignment, dryRun, cfg.writeEnabled);\n    return { json: { ...$json, action, writeRequested: action === 'write', hubspotBody: buildUpsertBody($json.lead, $json.scored, $json.assignment, cfg.batch) } };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "n-payload",
+      "name": "Build payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "n-if-c1",
+              "leftValue": "={{ $json.writeRequested }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "n-if",
+      "name": "Write requested?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1980,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://api.hubapi.com/account-info/v3/details",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "options": {}
+      },
+      "id": "n-account",
+      "name": "HubSpot account check",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1320,
+        0
+      ],
+      "credentials": {
+        "hubspotAppToken": {
+          "id": "REPLACE_ME",
+          "name": "Pellandry demo HubSpot app token"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Fails closed: any doubt about which portal the token belongs to stops the run before a write.\n    const expected = String($('Config').item.json.config.expectedPortalId || '');\n    if (!expected || expected.indexOf('REPLACE_') === 0) throw new Error('Portal guard: expected portal not configured. Refusing to write.');\n    if (String($json.portalId) !== expected) throw new Error('Portal guard: connected portal is not the demo portal. Refusing to write.');\n    return { json: { ...$('Build payload').item.json, portalVerified: true } };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "n-guard",
+      "name": "Portal guard",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1540,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.hubapi.com/crm/v3/objects/contacts/batch/upsert",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "hubspotAppToken",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.hubspotBody) }}",
+        "options": {}
+      },
+      "id": "n-upsert",
+      "name": "HubSpot upsert",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2200,
+        -120
+      ],
+      "credentials": {
+        "hubspotAppToken": {
+          "id": "REPLACE_ME",
+          "name": "Pellandry demo HubSpot app token"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const b = $('Build payload').item.json;\n    const written = Array.isArray($json.results);\n    return { json: { response: {\n      lead_id: b.lead.lead_id,\n      email: b.lead.email,\n      score: b.scored.score,\n      tier: b.scored.tier,\n      score_breakdown: b.scored.breakdown,\n      rules_version: b.scored.rules_version,\n      assigned_rep: b.assignment.rep,\n      reason: b.assignment.reason,\n      duplicate: b.assignment.duplicate,\n      issues: b.lead.issues,\n      portal_verified: $('Portal guard').item.json.portalVerified === true,\n      action: written ? 'written' : b.action,\n      hubspot: written ? { status: $json.status, id: $json.results[0] && $json.results[0].id } : null,\n      properties: b.hubspotBody.inputs[0].properties,\n    } } };",
+        "mode": "runOnceForEachItem"
+      },
+      "id": "n-shape",
+      "name": "Shape response",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2420,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json.response }}",
+        "options": {}
+      },
+      "id": "n-respond",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        2640,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Config",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Config": {
+      "main": [
+        [
+          {
+            "node": "Normalize",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize": {
+      "main": [
+        [
+          {
+            "node": "Score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score": {
+      "main": [
+        [
+          {
+            "node": "Route",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route": {
+      "main": [
+        [
+          {
+            "node": "Build payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build payload": {
+      "main": [
+        [
+          {
+            "node": "HubSpot account check",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HubSpot account check": {
+      "main": [
+        [
+          {
+            "node": "Portal guard",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Portal guard": {
+      "main": [
+        [
+          {
+            "node": "Write requested?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write requested?": {
+      "main": [
+        [
+          {
+            "node": "HubSpot upsert",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Shape response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HubSpot upsert": {
+      "main": [
+        [
+          {
+            "node": "Shape response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Shape response": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

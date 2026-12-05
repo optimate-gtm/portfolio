@@ -1,0 +1,182 @@
+[
+  {
+    "lead_id": "T-001",
+    "email": "marisol.quenby@tallowmere.example.com",
+    "score": 100,
+    "tier": "hot",
+    "assigned_rep": "Avery Cole",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-002",
+    "email": "idris.vandermeer@corvane.example.com",
+    "score": 85,
+    "tier": "hot",
+    "assigned_rep": "Jordan Reyes",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-003",
+    "email": "oksana.pell@fennick.example.com",
+    "score": 75,
+    "tier": "hot",
+    "assigned_rep": "Sam Patel",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-004",
+    "email": "lowell.brandt@harrowgate.example.com",
+    "score": 55,
+    "tier": "warm",
+    "assigned_rep": "Morgan Lee",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-005",
+    "email": "tamsin.whitlock@quillfeather.example.com",
+    "score": 95,
+    "tier": "hot",
+    "assigned_rep": "Avery Cole",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-006",
+    "email": "bram.estevez@ashgrove.example.com",
+    "score": 25,
+    "tier": "cold",
+    "assigned_rep": "Jordan Reyes",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-007",
+    "email": "nadia.fairweather@yarrowfield.example.com",
+    "score": 85,
+    "tier": "hot",
+    "assigned_rep": "Sam Patel",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-008",
+    "email": "cormac.lindqvist@dunmore.example.com",
+    "score": 60,
+    "tier": "warm",
+    "assigned_rep": "Morgan Lee",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-009",
+    "email": "jun.halloran@marlowe.example.com",
+    "score": 50,
+    "tier": "warm",
+    "assigned_rep": "Avery Cole",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-010",
+    "email": "petra.szymanski@oldacre.example.com",
+    "score": 80,
+    "tier": "hot",
+    "assigned_rep": "Jordan Reyes",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-011",
+    "email": "elias.thorne@pennywhistle.example.com",
+    "score": 95,
+    "tier": "hot",
+    "assigned_rep": "Sam Patel",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-012",
+    "email": "rosalind.achterberg@gantryvale.example.com",
+    "score": 60,
+    "tier": "warm",
+    "assigned_rep": "Morgan Lee",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-013",
+    "email": "oksana.pell@fennick.example.com",
+    "score": 95,
+    "tier": "hot",
+    "assigned_rep": "Sam Patel",
+    "reason": "duplicate_keeps_original_rep",
+    "action": "duplicate_skipped"
+  },
+  {
+    "lead_id": "T-014",
+    "email": "wendell.pryce@stonebridge.example.com",
+    "score": 90,
+    "tier": "hot",
+    "assigned_rep": "Avery Cole",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-015",
+    "email": "ingrid.calloway@mossfield.example.com",
+    "score": 80,
+    "tier": "hot",
+    "assigned_rep": "Jordan Reyes",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-016",
+    "email": "teodoro.ashby@brackenridge.example.com",
+    "score": 55,
+    "tier": "warm",
+    "assigned_rep": "Sam Patel",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-017",
+    "email": "fiona.marsh@nocompany.example.com",
+    "score": 90,
+    "tier": "hot",
+    "assigned_rep": "Fallback",
+    "reason": "missing_company",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-018",
+    "email": "hanna.voss-example.com",
+    "score": 100,
+    "tier": "hot",
+    "assigned_rep": "Fallback",
+    "reason": "invalid_email",
+    "action": "blocked"
+  },
+  {
+    "lead_id": "T-019",
+    "email": "kofi.lindahl@vantagereach.example.com",
+    "score": 80,
+    "tier": "hot",
+    "assigned_rep": "Morgan Lee",
+    "reason": "round_robin",
+    "action": "dry_run"
+  },
+  {
+    "lead_id": "T-020",
+    "email": "sabine.ostrander@eldermoor.example.com",
+    "score": 100,
+    "tier": "hot",
+    "assigned_rep": "Avery Cole",
+    "reason": "round_robin",
+    "action": "dry_run"
+  }
+]
