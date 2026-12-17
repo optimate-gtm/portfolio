@@ -1,13 +1,14 @@
 # Optimate GTM portfolio
 
-David Rutledge builds the systems behind go-to-market: CRM data quality, lead scoring and routing, and enrichment, mostly on HubSpot.
+David Rutledge builds the systems behind go-to-market: CRM architecture and migrations, data quality, lead scoring and routing, and enrichment on HubSpot and Attio.
 
-This repo shows six working cases. Each one says what was built, what was measured and what is not done. The demo code for cases 01, 02, 03 and 06 is here so you can see how it is built. Case 04 is a write-up only, and the paid product and its working material are kept in private repositories.
+This repo shows seven working cases. Each one says what was built, what was measured and what is not done. The demo code for cases 01, 02, 03 and 06 is here so you can see how it is built. Cases 04 and 07 are write-ups only, and the paid products and working scripts are kept in private repositories.
 
 [Optimate GTM](https://optimategtm.com) · [LinkedIn](https://linkedin.com/in/david-m-rutledge)
 
 ## Start here
 
+- **[Case 07, HubSpot to Attio migration](cases/07-attio-migration/README.md).** Scripted API migration tested across 11 tests up to 4,000 people and 1,200 companies: 0 mismatches, 0 duplicates after crash and resume, clean batch rollback.
 - **[Case 04, HubSpot audit](cases/04-hubspot-audit/README.md).** One read-only pull of a HubSpot portal, scored two ways, with a [sample report](report-frame/samples/crm-identity_sample_v0.2.pdf) in the audit's report format.
 - **[Case 03, lead routing in n8n](cases/03-n8n-routing/README.md).** Scoring, round-robin assignment and a write gate that fails closed, with code, tests, workflow exports and screenshots.
 
@@ -21,6 +22,7 @@ This repo shows six working cases. Each one says what was built, what was measur
 | [04 HubSpot audit](cases/04-hubspot-audit/README.md) | Knowing whether a HubSpot portal is ready for scale and for AI | HubSpot API | Live demo | Write-up and sample report |
 | [05 Enrichment-to-CRM routing](cases/05-enrichment-routing/README.md) | Writing an enriched lead into a live CRM without overwriting data or contacting the wrong person | Apollo, n8n, HubSpot | Docs only | Design write-up |
 | [06 Clay enrichment](cases/06-clay-enrichment/README.md) | Finding a validated work email for each person on a list | Clay, Apollo, n8n | Live demo | Column spec, redacted results |
+| [07 HubSpot to Attio migration](cases/07-attio-migration/README.md) | Moving CRM records to Attio at volume with plan fingerprints, read-backs and rollback | Attio API, HubSpot API, Python | Live demo | Write-up only |
 
 Status labels: **Live demo** ran against the demo portal or a real trial, with results shown. **Partly run** has measured parts and parts not yet run. **Paused** is built and not extended. **Docs only** shows the design without the build.
 
@@ -32,6 +34,7 @@ Status labels: **Live demo** ran against the demo portal or a real trial, with r
 - **04.** A sample run on the demo portal scored GTM readiness 2.42 and AI data readiness 2.15 on a 0 to 4 scale, verdict "almost" (provisional), with pipeline health at 3.92. The top fix is duplicate contacts. Calibration is not finished.
 - **05.** Built, dry run clean, one write read back, inactive. The design is shown here.
 - **06.** 30 of 32 rows got a valid email, for 20.5 credits and 64 actions.
+- **07.** 4,000 of 4,000 people and 1,200 of 1,200 companies read back with 0 mismatches, 0 duplicates after a mid-run timeout and resume, and 0 rate-limit errors across 5,198 writes.
 
 ![Redacted results of the 32-row Clay run: row, match status, provider, validation](cases/06-clay-enrichment/screenshots/06-redacted-sample-rows.png)
 
