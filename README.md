@@ -32,7 +32,7 @@ Status labels: **Live demo** ran against the demo portal or a real trial, with r
 - **01.** Seed and cleanup are measured on a synthetic CRM: 152 nonstandard cells before the clean stage, 0 after. The baseline export, merges and repairs are not run, so no before-and-after figures are shown for them.
 - **02.** Script and 7 automated tests built. No results are published yet.
 - **03.** 20 fixture leads match the expected results, backed by 25 automated tests. A dry run of all 20 and one real write ran on the demo portal. The 20-lead write batch is not run.
-- **04.** A sample run on the demo portal scored GTM readiness 2.42 and AI data readiness 2.15 on a 0 to 4 scale, verdict "almost" (provisional), with pipeline health at 3.92. The top fix is duplicate contacts. Calibration is not finished.
+- **04.** Measured 2026-12-20: a run on the demo portal, which holds only synthetic records with planted defects, scored GTM readiness 2.65, AI data readiness 3.05 and pipeline health 2.65 on a 0 to 4 scale, and found 10 problem areas. It made 7,330 API calls with 0 skipped, and estimates 72 to 189 hours for 38 fixes. Calibration is not finished.
 - **05.** Built, dry run clean, one write read back, inactive. The design is shown here.
 - **06.** 30 of 32 rows got a valid email, for 20.5 credits and 64 actions.
 - **07.** 4,000 of 4,000 people and 1,200 of 1,200 companies read back with 0 mismatches, 0 duplicates after a mid-run timeout and resume, and 0 rate-limit errors across 5,198 writes.
