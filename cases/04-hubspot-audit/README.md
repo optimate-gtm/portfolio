@@ -23,9 +23,22 @@ The output is a seven-section report with ranked fixes. A separate pipeline and 
 
 ## Result
 
-A sample run on the demo portal (fictional company, no personal data) scored GTM readiness 2.42 and AI data readiness 2.15 on a 0 to 4 scale. The verdict is "almost" (provisional), with pipeline health at 3.92. The top fix is duplicate contacts. A fresh run reproduced the earlier official run exactly.
+Measured 2026-12-20 (run `audit_20261220T234859Z`, rubric v0.3): a run on the demo portal (fictional company, fully synthetic records with planted defects) scored GTM readiness 2.65, AI data readiness 3.05 and pipeline health 2.65 on a 0 to 4 scale. The run found 10 problem areas. It made 7,330 API calls, with 0 skipped. The estimate is 72 to 189 hours for 38 fixes, and 46 to 128 hours for the 30/60/90 plan. The report lists 9 fixes.
 
-The report format is shown in the sample at [report-frame/samples/crm-identity_sample_v0.2.pdf](../../report-frame/samples/crm-identity_sample_v0.2.pdf).
+Findings on the first page of the report. Every count below comes from defects planted in the synthetic data:
+
+- Duplicate contacts: 2,348 of 155,639 (1.51%). 1,564 match a pattern and 784 are close spellings.
+- Duplicate companies: 4,084 of 77,571 (5.26%).
+- Open deals past their close date: 3,911 of 9,336.
+- Open deals with no owner: 480.
+- Lead stage and lifecycle stage disagree: 4,603 of 7,379 (62.38%).
+- Deals with no contact: 1,285.
+- Contacts with no company: 5,069.
+- Custom properties unused: 44 of 47.
+- Phone format checks, including 400 phones with an Apollo apostrophe prefix.
+- Workflows reviewed, with calibration workflows counted separately.
+
+The report format is shown in the sample at [report-frame/samples/crm-identity_sample_v0.2.pdf](../../report-frame/samples/crm-identity_sample_v0.2.pdf). This sample shows an earlier report layout and does not contain the 2026-12-20 results.
 
 ## Limits
 
